@@ -1,0 +1,49 @@
+{
+  "date": "2026-11-23",
+  "source": "User-attached PNG references, numbered in upload order",
+  "count": 3,
+  "images": [
+    {
+      "id": "01",
+      "file": "01.png",
+      "source_file": "codex-clipboard-68a477e9-1115-4e4c-8083-63eb1dc01a73.png",
+      "role": "奖池余量、领取倍数与个人余额",
+      "size": [
+        1995,
+        1109
+      ],
+      "format": "PNG",
+      "mode": "RGB",
+      "bytes": 3140130,
+      "sha256": "9a9403b633602d1162d4b9994ea7c10c36f27d41f52595c2f921e56aa5b3bf53"
+    },
+    {
+      "id": "02",
+      "file": "02.png",
+      "source_file": "codex-clipboard-7c51f8de-f153-4382-aef4-6b7dac388522.png",
+      "role": "宝库展示、奖励与达成进度",
+      "size": [
+        840,
+        460
+      ],
+      "format": "PNG",
+      "mode": "RGB",
+      "bytes": 777396,
+      "sha256": "725b6d2ac9da66171d134a4d7204bca008aa571a4dd1c1513a1d3b6dec6317dd"
+    },
+    {
+      "id": "03",
+      "file": "03.png",
+      "source_file": "codex-clipboard-36779f04-cdec-4c3e-be3a-66f2663520e0.png",
+      "role": "对称武器淬炼与空槽",
+      "size": [
+        1384,
+        725
+      ],
+      "format": "PNG",
+      "mode": "RGB",
+      "bytes": 832491,
+      "sha256": "4eb2d7517380e596df49ad47d108408e56794c74d11cd32e9b7b4c6eae7b0573"
+    }
+  ]
+}
