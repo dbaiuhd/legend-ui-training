@@ -1,0 +1,88 @@
+{
+  "date": "2026-12-01",
+  "source": "User-attached WebP references, numbered in upload order",
+  "category": "传奇手游礼包弹窗",
+  "count": 8,
+  "images": [
+    {
+      "id": "01",
+      "file": "01.webp",
+      "source_file": "codex-clipboard-bbe3f398-aecc-45c0-b70c-2102075bc185.webp",
+      "role": "灵符证道，两档礼包与独立购买",
+      "size": [658, 410],
+      "format": "WEBP",
+      "bytes": 82958,
+      "sha256": "de4b920cc05553b4b893b6e04f9a9e817808f27335513adedfecb0c890c12c8d"
+    },
+    {
+      "id": "02",
+      "file": "02.webp",
+      "source_file": "codex-clipboard-7e7f71a5-39ce-4edb-b348-5393a2fc03f0.webp",
+      "role": "圣装传承，两档二选一与内容包含关系",
+      "size": [658, 359],
+      "format": "WEBP",
+      "bytes": 70212,
+      "sha256": "d2420824775d3f1fa28f54387ab27d2e8e6a203b506f51dad494f7fc7d46b42e"
+    },
+    {
+      "id": "03",
+      "file": "03.webp",
+      "source_file": "codex-clipboard-d374dbf9-06b7-4667-96ec-47face7befc3.webp",
+      "role": "剑意特权，兵器展示与单档购买",
+      "size": [658, 355],
+      "format": "WEBP",
+      "bytes": 77852,
+      "sha256": "0f4849b790836212b7ffd6cede022cc993aec15b4063c3e8bfb10b1bfcfa9933"
+    },
+    {
+      "id": "04",
+      "file": "04.webp",
+      "source_file": "codex-clipboard-2256c859-fce1-46e3-aeb8-2a9fcffbefd3.webp",
+      "role": "异火飞升，人物与两档二选一",
+      "size": [658, 372],
+      "format": "WEBP",
+      "bytes": 78230,
+      "sha256": "7a2b4f91f27be5acdacc691afa0bdc80a5013051c173a53b903e1182f124a526"
+    },
+    {
+      "id": "05",
+      "file": "05.webp",
+      "source_file": "codex-clipboard-ac8f7eff-f413-4980-bde4-17a3f1e65ebe.webp",
+      "role": "无限灵玉，变身预览、免费领取与直接购买",
+      "size": [658, 339],
+      "format": "WEBP",
+      "bytes": 89692,
+      "sha256": "eeddc35158cfde7698d0487ce5ff6f0a9ead76d1955ad0a38570e2dbdd42973f"
+    },
+    {
+      "id": "06",
+      "file": "06.webp",
+      "source_file": "codex-clipboard-5286d1f7-27e3-4175-9cc9-19a932f1ddfe.webp",
+      "role": "通关特权，围合奖励网格与领取进度",
+      "size": [658, 387],
+      "format": "WEBP",
+      "bytes": 99488,
+      "sha256": "ca54cc5c9f01424c82a7dd24633b93c16a1fe4b401c79ca9f86b1a813ef3ac84"
+    },
+    {
+      "id": "07",
+      "file": "07.webp",
+      "source_file": "codex-clipboard-e692ebde-bb1f-4dc1-b8fe-5bfceca89c18.webp",
+      "role": "限时福利，双排奖励、倒计时与战斗预览",
+      "size": [658, 396],
+      "format": "WEBP",
+      "bytes": 101140,
+      "sha256": "794bba229731ded636ae1b0a8a9803defe3bcac4349b97a510a31912d7aef656"
+    },
+    {
+      "id": "08",
+      "file": "08.webp",
+      "source_file": "codex-clipboard-b5dd1395-f21a-46d4-bbb4-cccc73f600bb.webp",
+      "role": "大陆礼包，战斗预览、资源金额与领取条件",
+      "size": [658, 423],
+      "format": "WEBP",
+      "bytes": 76380,
+      "sha256": "c3ed11bf6f32f6f890e261aa223a411a588f61d05a3416ddf8f20ad272d0257e"
+    }
+  ]
+}
