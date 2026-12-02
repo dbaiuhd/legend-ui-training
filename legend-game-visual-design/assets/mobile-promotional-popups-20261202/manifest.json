@@ -1,0 +1,74 @@
+{
+  "date": "2026-12-02",
+  "source": "User-attached PNG references, numbered in upload order",
+  "category": "Mobile game promotional popups across multiple genres",
+  "count": 6,
+  "images": [
+    {
+      "id": "01",
+      "file": "01.png",
+      "source_file": "codex-clipboard-30b286e2-9df5-4241-b3f2-47c841bd78e1.png",
+      "role": "Legend first-recharge offer; warrior, fiery sword and ornate framed popup",
+      "size": [1200, 653],
+      "format": "PNG",
+      "mode": "RGBA",
+      "bytes": 1220400,
+      "sha256": "4ecb3fcdc8cecedf9d7583bd7ea2b486b04388b3950d0d01d79ebb255371b642"
+    },
+    {
+      "id": "02",
+      "file": "02.png",
+      "source_file": "codex-clipboard-5a5c7fff-947d-4573-9286-cd24273774bc.png",
+      "role": "Warrior-game reservation rewards; heroic character and framed reward showcase",
+      "size": [1575, 816],
+      "format": "PNG",
+      "mode": "RGBA",
+      "bytes": 2156560,
+      "sha256": "47f79b000454e6ffcb4dd6b0d8ffe97e788df96c3dc1c3efad6d0e43b205394f"
+    },
+    {
+      "id": "03",
+      "file": "03.png",
+      "source_file": "codex-clipboard-0b073650-e1f4-44a5-a3f9-cda3b3c224ee.png",
+      "role": "Legend mid-autumn event popup; purple festival styling with character and reward pillars",
+      "size": [1266, 585],
+      "format": "PNG",
+      "mode": "RGB",
+      "bytes": 1187844,
+      "sha256": "d9c0d6ab3e07e7947b1109453e0141d7d8f5e7bd00d5a77e6331c9130dba2629"
+    },
+    {
+      "id": "04",
+      "file": "04.png",
+      "source_file": "codex-clipboard-2e739837-0817-4857-af32-efe20077be34.png",
+      "role": "Colorful mobile game treasure event; paired spirits, flowing water and teal-gold ornament",
+      "size": [2352, 1080],
+      "format": "PNG",
+      "mode": "RGB",
+      "bytes": 4401815,
+      "sha256": "5fe3289780b84a3c25e3c11b683578be24a92d0077142ff5d558fe4367245061"
+    },
+    {
+      "id": "05",
+      "file": "05.png",
+      "source_file": "codex-clipboard-3366f826-2abc-4875-94af-dd0765d8c010.png",
+      "role": "Skin debut event popup; moonlit blue palette, calligraphic typography and character reveal",
+      "size": [2400, 1080],
+      "format": "PNG",
+      "mode": "RGB",
+      "bytes": 3280310,
+      "sha256": "060f60bd671c0d1b5cf8fa5f62830a82d1cb253e60a18d56974c310aad172b6b"
+    },
+    {
+      "id": "06",
+      "file": "06.png",
+      "source_file": "codex-clipboard-dda233c7-daa2-490e-be45-e51f19eff481.png",
+      "role": "Game character-catalogue popup; huge title integrated with central character and flowing blue silk forms",
+      "size": [1600, 900],
+      "format": "PNG",
+      "mode": "RGB",
+      "bytes": 1933746,
+      "sha256": "d2fa5ff722974a6dd99b4d37dd4dc58317b642c70f0295360d5296f99ab6d230"
+    }
+  ]
+}
