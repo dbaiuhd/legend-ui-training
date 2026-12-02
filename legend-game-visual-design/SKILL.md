@@ -25,7 +25,7 @@ description: Design, analyze, and write image prompts for Chinese Legend/Mir gam
 | 暗黑超变活动、四档角色选择、渡劫/锻造、冰域挑战、角色圆盘、三档投资、动态奖励 GIF | [暗黑超变活动与动态面板](references/chaobian-activity-motion.md)，按原型查看对应素材 | 手游适配规则；指定“暗黑超变”时遵循黑金薄边与少量红纹 |
 | 世界地图选区、龙宫探索/排行、战令矩阵、收藏图鉴、档位礼包对比、宝阁奖池、开服活动多子页、共壳的养成入口与单件进阶 | [活动系统参考](references/approved-activity-systems-20261117.md)，按索引查看相关原图；紧凑窗口见其中的手游补充 | 标准表格补充功能窗口规则；武神、元素与特权按需补充主题界面规则 |
 | 传奇手游礼包弹窗（单档特权、二选一礼包、免费领与直接买、限时福利、带战斗预览） | [传奇手游礼包弹窗](references/approved-activity-systems-20261117.md#传奇手游礼包弹窗)，同类弹窗优先参考这组获用户认可的美术风格 | 美术评图或改稿结合下方的[美术判断与改稿](references/approved-activity-systems-20261117.md#美术判断与改稿)，并按手游实际显示尺寸检查 |
-| 传奇首充礼包、手游预约奖励、节庆活动弹窗、角色/皮肤登场弹窗 | [手游推广与活动弹窗参考](references/approved-activity-systems-20261117.md#手游推广与活动弹窗参考)，按游戏题材与窗口用途选择样例 | 不同游戏风格分开借鉴；传奇与其他手游的素材不互相套用 |
+| 传奇首充礼包、手游预约奖励、节庆活动弹窗、角色/皮肤登场弹窗 | [手游推广与活动弹窗参考](references/approved-activity-systems-20261117.md#手游推广与活动弹窗参考)，按游戏题材与窗口用途选择样例 | 需要异形活动主视觉、限时礼包和签到奖励陈列时，补充 [AOV 活动与礼包画板](references/approved-activity-systems-20261117.md#aov-活动与礼包画板) |
 | 怪物图鉴、地图/副本入口、小型合成窗、每日奖励、分档礼包、经典圆盘或角色养成 | [approved-legacy-ui-20261120.md](references/approved-legacy-ui-20261120.md)，按类别查看相关原图 | 标准功能窗口规则；圆盘养成补充既有圆盘规则；礼包按需补充主题礼包规则 |
 | 手游界面适配、横竖屏弹窗、触控按钮、安全区、底部操作栏、移动版列表与滚动内容 | [mobile-ui-design.md](references/mobile-ui-design.md) | 再按具体功能读取图鉴、圆盘、礼包或活动参考 |
 | 宣传图、买量图、商店五图、公众号横幅、开服 KV | [marketing-design.md](references/marketing-design.md) | 买量任务读取 [买量板](references/huaban-buy-traffic-board.md)；横幅/KV 读取 [banner 板](references/huaban-19157479-banner-board.md) |
