@@ -1,0 +1,63 @@
+{
+  "date": "2026-12-03",
+  "source": "User-attached PNG references, numbered in upload order",
+  "category": "Landscape mobile game reward and action popups",
+  "count": 5,
+  "images": [
+    {
+      "id": "01",
+      "file": "01.png",
+      "source_file": "codex-clipboard-134608c3-747a-4a4e-8626-10deb4f1a0fe.png",
+      "role": "Skin direct sale with teal and gold calligraphy and a separate price panel",
+      "size": [1136, 640],
+      "format": "PNG",
+      "mode": "RGBA",
+      "bytes": 1220547,
+      "sha256": "8a5dfa886edcd3f0f98e178cd9e1c5d796b569a1b34d3b95c4eadc4e5c445f06"
+    },
+    {
+      "id": "02",
+      "file": "02.png",
+      "source_file": "codex-clipboard-5c96f362-ac3d-4ef0-8401-ce2a4cea18f4.png",
+      "role": "Team invitation with aligned reward cards, acquisition labels and accept or decline actions",
+      "size": [2532, 1170],
+      "format": "PNG",
+      "mode": "RGB",
+      "bytes": 3109272,
+      "sha256": "6c159a9cf25c71ffb6aa8e3e4e04d0869363fd3ba9ad2eb4069e51611dd0b053"
+    },
+    {
+      "id": "03",
+      "file": "03.png",
+      "source_file": "codex-clipboard-5627a7fe-f6f9-42fe-861b-3a4839ad3c17.png",
+      "role": "Two-row prize shelf with separate claim and draw actions",
+      "size": [1792, 828],
+      "format": "PNG",
+      "mode": "RGB",
+      "bytes": 1766707,
+      "sha256": "d3feb1041cfb014c7df8d1723d95504fc9ec6f29a9a8a88b04c64f3fcb204ef6"
+    },
+    {
+      "id": "04",
+      "file": "04.png",
+      "source_file": "codex-clipboard-5dec8b8a-ddd9-4624-b5d2-1eebacfee3ef.png",
+      "role": "Login reward with a day-card row, current reward details and claim action",
+      "size": [1560, 878],
+      "format": "PNG",
+      "mode": "RGB",
+      "bytes": 1347845,
+      "sha256": "0384bf81ee22de21367ba7f84ce7ff68d85705b11cbd9aef299711a084c5d048"
+    },
+    {
+      "id": "05",
+      "file": "05.png",
+      "source_file": "codex-clipboard-ea8b3d69-e9b4-4345-98be-a30accb4fdba.png",
+      "role": "New hero trial with costume previews and separate practice and challenge routes",
+      "size": [2532, 1170],
+      "format": "PNG",
+      "mode": "RGB",
+      "bytes": 3553841,
+      "sha256": "0e642f8fd4735452c24b8644cc09be41a2327c2677529feec7cee47027b6891f"
+    }
+  ]
+}
