@@ -1,0 +1,66 @@
+{
+  "date": "2026-12-03",
+  "source": "User-attached PNG references, numbered in upload order",
+  "category": "Landscape mobile game character event popups",
+  "count": 5,
+  "images": [
+    {
+      "id": "01",
+      "file": "../mobile-promotional-popups-20261202/06.png",
+      "source_file": "codex-clipboard-ff41914c-8c7e-47d9-85bf-ba9c4c62d499.png",
+      "source_size": [1252, 668],
+      "source_relation": "Tighter crop of the same shot. Reuses the previously archived full screenshot.",
+      "role": "Character reveal with moon disc, split calligraphy and centered action",
+      "size": [1600, 900],
+      "format": "PNG",
+      "mode": "RGB",
+      "bytes": 1933746,
+      "sha256": "d2fa5ff722974a6dd99b4d37dd4dc58317b642c70f0295360d5296f99ab6d230"
+    },
+    {
+      "id": "02",
+      "file": "02.png",
+      "source_file": "codex-clipboard-af6c57ae-1422-4df2-b58c-9aa1a442a1b7.png",
+      "role": "Limited-time direct sale with dark armor, cyan spirit mist and a right-side price stack",
+      "size": [1136, 640],
+      "format": "PNG",
+      "mode": "RGBA",
+      "bytes": 1210821,
+      "sha256": "fc0b891e3c3372762e5dc548251619d8ecc40ee03fcbf0c18e84699096eb0ac9"
+    },
+    {
+      "id": "03",
+      "file": "03.png",
+      "source_file": "codex-clipboard-b30b5ba4-8852-4053-bea8-4785043d2b3c.png",
+      "role": "Multi-form character unlock with faceted tails and a lower-right action",
+      "size": [1730, 799],
+      "format": "PNG",
+      "mode": "RGB",
+      "bytes": 2010509,
+      "sha256": "2a2daa8fded856e661561bb0cb35618f0f047c5e970d5e617de4d8401a7bf869"
+    },
+    {
+      "id": "04",
+      "file": "04.png",
+      "source_file": "codex-clipboard-6950a7a1-11d9-45f9-b760-ad46ccd8c0eb.png",
+      "role": "Returning character collection with triangular group composition and nearby nameplates",
+      "size": [1624, 740],
+      "format": "PNG",
+      "mode": "RGB",
+      "bytes": 1767858,
+      "sha256": "cd592eba1d09a416851f54f0631cb3b28f890a0588de4c7e639edf138805fc89"
+    },
+    {
+      "id": "05",
+      "file": "05.png",
+      "source_file": "codex-clipboard-a327f971-8ca4-4f1c-adce-7594e7b0f398.png",
+      "related_pin": "https://huaban.com/pins/6795713503",
+      "role": "Battle pass announcement with two characters, a thin frame and a centered button",
+      "size": [1136, 640],
+      "format": "PNG",
+      "mode": "RGBA",
+      "bytes": 1258970,
+      "sha256": "d879b50535f149a22aa74427ddfd406c12caf3801e8467cf64d0b521187055b4"
+    }
+  ]
+}
