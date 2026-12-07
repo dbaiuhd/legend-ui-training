@@ -31,6 +31,8 @@ description: Design, analyze, and write image prompts for Chinese Legend/Mir gam
 | 宣传图、买量图、商店五图、公众号横幅、开服 KV | [marketing-design.md](references/marketing-design.md) | 买量任务读取 [买量板](references/huaban-buy-traffic-board.md)；横幅/KV 读取 [banner 板](references/huaban-19157479-banner-board.md) |
 | 独立游戏 Logo、题字、标题资产 | [logo-design.md](references/logo-design.md) | 只借用其他类别中与本任务相关的材质或字形线索 |
 
+写传奇手游主题活动、礼包、时装登场和福利弹窗的通用生图或改图提示词时，优先从用户提供的活动图里选择[异形外轮廓参考](references/approved-activity-systems-20261117.md#主题弹窗的异形外轮廓)，把形成外沿的元素、局部出框的位置和收边方式写明。按当前原型的功能和明确边框要求选用，标准功能窗按对应组件规则处理。
+
 按用户目标和实际功能分类。剧情图有大人物和题字也可能是游戏内任务；包含背包或奖励表的图片也可能是广告。混合任务选择主要用途，再补充必要组件规则。常规 UI 不加载宣传板，也不套用广告 CTA、夸张数字或红金火焰。
 
 本地花瓣素材在 `assets/huaban-board-100278708/raw`，来源索引在 `assets/huaban-board-100278708/manifest.json`；用户认可的 18 张面板与剧情图在 `assets/user-approved-ui-story-20261110/`；2026-11-17 上传的 8 张主题界面去重后为 7 张，位于 `assets/user-approved-themed-ui-20261117/`。同日从 `jn` 目录补充 44 个文件、38 张不重复活动系统参考，入口为 `assets/user-approved-activity-systems-20261117/manifest.json`；2026-11-20 再补充 7 张经典端游 UI 参考，入口为 `assets/user-approved-legacy-ui-20261120/manifest.json`。手游适配规则入口为 [mobile-ui-design.md](references/mobile-ui-design.md)。完全相同的既有素材复用原路径，文件对应关系以各 manifest 为准。只查看当前类别需要的样例。这些是参考资料，不代表模型权重经过训练。
