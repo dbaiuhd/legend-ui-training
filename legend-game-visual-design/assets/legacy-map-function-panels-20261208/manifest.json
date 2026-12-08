@@ -1,0 +1,81 @@
+{
+  "date": "2026-12-08",
+  "source": "User-attached WebP references, numbered in upload order",
+  "category": "Classic Legend map and function panels for mobile UI reference",
+  "count": 6,
+  "images": [
+    {
+      "id": "01",
+      "file": "01.webp",
+      "source_file": "codex-clipboard-3f9c4c14-ff88-40df-962d-b89db4495aab.webp",
+      "role": "Island map with vertical labels and focal markers",
+      "size": [240, 180],
+      "format": "WEBP",
+      "mode": "RGB",
+      "frames": 1,
+      "bytes": 11600,
+      "sha256": "e60c6815708420faad4dfefce5616b655be3dd408aeeb5415808eb6d32c34314"
+    },
+    {
+      "id": "02",
+      "file": "02.webp",
+      "source_file": "codex-clipboard-caa16b66-4324-41df-8aab-4385858274bf.webp",
+      "role": "Character and parchment panel with aligned bottom actions",
+      "size": [240, 180],
+      "format": "WEBP",
+      "mode": "RGB",
+      "frames": 1,
+      "bytes": 14934,
+      "sha256": "daa40d500f1405bcc470224215590a1adea5a89cb3136f6d10e258cc51e4ba68"
+    },
+    {
+      "id": "03",
+      "file": "03.webp",
+      "source_file": "codex-clipboard-544ee8e3-6e91-4eca-8cb3-cbc2cfb9bdd7.webp",
+      "role": "Dark armored character beside four aligned action rows",
+      "size": [240, 180],
+      "format": "WEBP",
+      "mode": "RGB",
+      "frames": 1,
+      "bytes": 14356,
+      "sha256": "17ac0aaab04bbd76153252ecbef295e97a98d5354d1ddcff8f2636b0fb02cb45"
+    },
+    {
+      "id": "04",
+      "file": "../chaobian-activity-motion-20261120/01.webp",
+      "source_file": "codex-clipboard-763ef5ce-5e97-408b-8882-257968c61c5b.webp",
+      "source_relation": "Byte-identical to the previously archived WebP",
+      "role": "Four equal-width encounter scene cards",
+      "size": [240, 118],
+      "format": "WEBP",
+      "mode": "RGB",
+      "frames": 1,
+      "bytes": 8378,
+      "sha256": "5f982de55da6c0bcd052737790d5b360a2351dbbcb0a274fd809e90abaec6e64"
+    },
+    {
+      "id": "05",
+      "file": "05.webp",
+      "source_file": "codex-clipboard-a7a13fa9-2f48-4246-ad64-41823c985a67.webp",
+      "role": "Red and gold character, dark text area, and themed objects along the bottom edge",
+      "size": [240, 180],
+      "format": "WEBP",
+      "mode": "RGB",
+      "frames": 1,
+      "bytes": 16920,
+      "sha256": "d891daec2cf2b01ce4b549f41e0a577510299c2e3677db0c4a65efedd592fa87"
+    },
+    {
+      "id": "06",
+      "file": "06.webp",
+      "source_file": "codex-clipboard-360f8ed6-ee80-4d50-b8d3-dec3876702c1.webp",
+      "role": "Three-column comparison with vertical lettering and a shared bottom action",
+      "size": [240, 180],
+      "format": "WEBP",
+      "mode": "RGB",
+      "frames": 1,
+      "bytes": 14580,
+      "sha256": "f517450198efbc450a91b84153f7d406c8be206f62515bb83052cd8de5bf59a6"
+    }
+  ]
+}
