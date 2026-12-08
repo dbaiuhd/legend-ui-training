@@ -1,0 +1,49 @@
+{
+  "source": "User-attached WebP references in upload order",
+  "category": "Mobile skin launches, festival hubs, hero unlocks and welfare events",
+  "count": 6,
+  "images": [
+    {
+      "id": "01", "file": "01.webp",
+      "source_file": "codex-clipboard-6dc346ca-3e32-4f03-b3e5-c661eb7eb7a1.webp",
+      "role": "Skin launch with violet-pink loops and a wide lower headline",
+      "size": [240, 138], "format": "WEBP", "mode": "RGB", "frames": 1,
+      "bytes": 9008, "sha256": "6e5184f621a8cba5a1273cefa22d311c3633a31fc6915c453eeb6ec25273f461"
+    },
+    {
+      "id": "02", "file": "02.webp",
+      "source_file": "codex-clipboard-338ab42a-0271-4247-91f3-d152149c18e7.webp",
+      "role": "Festival hub with three arched plaques and a single main action",
+      "size": [658, 322], "format": "WEBP", "mode": "RGB", "frames": 1,
+      "bytes": 55786, "sha256": "b10ad861b15a9603492fe1a996d310d45266485dcee57c2da2d0a3bb74dd73e9"
+    },
+    {
+      "id": "03", "file": "03.webp",
+      "source_file": "codex-clipboard-8f33d49b-26ee-425d-b180-f60e84ee9748.webp",
+      "role": "Violet character reveal, vertical lettering and a warm action button",
+      "size": [240, 108], "format": "WEBP", "mode": "RGB", "frames": 1,
+      "bytes": 6414, "sha256": "2ecbdaa775335666d73a697ea47828c0567e9acd8439780845e66dd1cad9f794"
+    },
+    {
+      "id": "04", "file": "04.webp",
+      "source_file": "codex-clipboard-680c5228-9ac2-4e8b-8728-063782ce9b0c.webp",
+      "role": "Welfare event with a wave silhouette, bubble rewards and white calligraphy",
+      "size": [658, 296], "format": "WEBP", "mode": "RGB", "frames": 1,
+      "bytes": 48520, "sha256": "dea36593a2f983cb6b7fc86819328fe87fede6c5d0ba7cd961125219660db772"
+    },
+    {
+      "id": "05", "file": "05.webp",
+      "source_file": "codex-clipboard-585439c9-0e80-4dc7-8121-af25572769b6.webp",
+      "role": "Hero unlock with a descending spear and flame diagonal",
+      "size": [658, 304], "format": "WEBP", "mode": "RGB", "frames": 1,
+      "bytes": 40908, "sha256": "6f34e702c0036bea55c2e055ab3d081e47b4d9f958e95d578a892186e8d9f085"
+    },
+    {
+      "id": "06", "file": "06.webp",
+      "source_file": "codex-clipboard-1cdd28be-8cdf-49ae-906f-27d4a8fd288b.webp",
+      "role": "Armored character, teal upper arc and side clusters of themed items",
+      "size": [240, 111], "format": "WEBP", "mode": "RGB", "frames": 1,
+      "bytes": 8022, "sha256": "c00bfcbcf41a33eb9384155f1da5587c0fed97369b660ecb9c9368b11e3dcabc"
+    }
+  ]
+}
