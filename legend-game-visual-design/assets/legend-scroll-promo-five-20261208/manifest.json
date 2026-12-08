@@ -1,0 +1,68 @@
+{
+  "date": "2026-12-08",
+  "source": "User-attached PNG references, numbered in upload order",
+  "category": "Legend five-image promotional set with an angled scroll frame",
+  "count": 5,
+  "images": [
+    {
+      "id": "01",
+      "file": "01.png",
+      "source_file": "codex-clipboard-5f484ddf-7caa-41d6-878c-446ab94fd999.png",
+      "role": "Golden dragon effect and privilege list with a gold-armored warrior",
+      "size": [879, 496],
+      "format": "PNG",
+      "mode": "RGB",
+      "frames": 1,
+      "bytes": 910736,
+      "sha256": "6d4668f17c7171c7d72bd1308032557e5e272a00a6f90b699ad0280eb98fe635"
+    },
+    {
+      "id": "02",
+      "file": "02.png",
+      "source_file": "codex-clipboard-3c501287-d4dc-42ff-bff6-335771b3cc66.png",
+      "role": "Three experience tiers and a silver-haired swordsman",
+      "size": [873, 495],
+      "format": "PNG",
+      "mode": "RGB",
+      "frames": 1,
+      "bytes": 880993,
+      "sha256": "bad62f45fc81b9043e8376a0c4c44c435b243280237ade11af6359cb05537594"
+    },
+    {
+      "id": "03",
+      "file": "03.png",
+      "source_file": "codex-clipboard-edb359ae-747a-4538-ba85-6a3000956547.png",
+      "role": "Two progression panels with cool and warm badges and a molten-armored warrior",
+      "size": [878, 493],
+      "format": "PNG",
+      "mode": "RGB",
+      "frames": 1,
+      "bytes": 878126,
+      "sha256": "8821fb68a32ce49ebc5be898684a38f22feba35b3c7b53d2fd7f158d06e30f3a"
+    },
+    {
+      "id": "04",
+      "file": "04.png",
+      "source_file": "codex-clipboard-1e147265-b961-47d6-8990-23767bac52ab.png",
+      "role": "Blue-toned combat view with a banner-bearing warrior",
+      "size": [878, 493],
+      "format": "PNG",
+      "mode": "RGB",
+      "frames": 1,
+      "bytes": 934031,
+      "sha256": "720dbf709805b4e153f13722958e43ac874acb9d607107436aedc95c22f1c577"
+    },
+    {
+      "id": "05",
+      "file": "05.png",
+      "source_file": "codex-clipboard-1643603a-1727-4fd5-a65c-9e3bc52541de.png",
+      "role": "Privilege view recurring from 01 with a silver-and-gold warrior",
+      "size": [877, 496],
+      "format": "PNG",
+      "mode": "RGB",
+      "frames": 1,
+      "bytes": 877782,
+      "sha256": "ec4bec5f427ca411e504004a536e26eab2e8f5d3531cc56dda0eb8df2e38c3c1"
+    }
+  ]
+}

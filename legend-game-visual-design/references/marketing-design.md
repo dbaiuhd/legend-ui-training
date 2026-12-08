@@ -14,6 +14,7 @@ When redesigning existing images:
 
 制作商店宣传五图或成套展示提示词时，读取 [传奇 APP 商店宣传五图逐图笔记](legend-app-store-five-20261208.md)。这组样例以前四张的共用版式展示玩法，以第五张全幅攻城场景收尾。按各页卖点选择实际画面、角色和题字，画幅与安全区以目标商店及用户给定规格为准。
 
+需要参考斜卷轴承载玩法画面、右侧人物局部搭框与粗体标题的统一版式时，读取 [传奇斜卷轴宣传五图逐图笔记](legend-scroll-promo-five-20261208.md)。五张均沿用卷轴与标题的位置，可按页面内容替换内图和立绘。
 
 ## Marketing And KV Style Directions
 
