@@ -1,0 +1,57 @@
+{
+  "date": "2026-12-08",
+  "source": "User-attached WebP references in upload order",
+  "category": "Mobile character reveals and flowing irregular popup silhouettes",
+  "count": 7,
+  "images": [
+    {
+      "id": "01", "file": "01.webp",
+      "source_file": "codex-clipboard-de9b877f-cd79-4524-800f-22e30e8c90fe.webp",
+      "role": "Gold armored character and beast silhouettes above a broad title",
+      "size": [240, 135], "format": "WEBP", "mode": "RGB", "frames": 1,
+      "bytes": 8658, "sha256": "ab6fe5dfc9f6fd8aa8cb3989bdb5c919f3700e25a860ad2a9cd26044a8dbcc93"
+    },
+    {
+      "id": "02", "file": "02.webp",
+      "source_file": "codex-clipboard-19c9f209-42d4-4d2e-988e-fb35109a362b.webp",
+      "role": "Purple character with four pointed reward columns",
+      "size": [240, 111], "format": "WEBP", "mode": "RGB", "frames": 1,
+      "bytes": 6738, "sha256": "2cbf73518bf423576f6332aea0e26164b424877136702ed28690c24ff8156dd1"
+    },
+    {
+      "id": "03", "file": "03.webp",
+      "source_file": "codex-clipboard-07d6ad30-caa9-4724-a0fb-b1a0ff482349.webp",
+      "role": "Ice-blue central figure, left benefit rows and white vertical title",
+      "size": [240, 109], "format": "WEBP", "mode": "RGB", "frames": 1,
+      "bytes": 6714, "sha256": "735112fb9152382aec17c40448a8e51abe0399134f96c10e1bfc57028f1aaf6a"
+    },
+    {
+      "id": "04", "file": "04.webp",
+      "source_file": "codex-clipboard-05662f38-465f-4c8a-aed7-44e3bfb65ae1.webp",
+      "role": "Gold character and vertical title beside four aligned rows",
+      "size": [240, 109], "format": "WEBP", "mode": "RGB", "frames": 1,
+      "bytes": 5460, "sha256": "7717e0ad647d7ff70f97f7cdea64eae01e8178e5ee9d3ef2fdd9dcc5ae476d4f"
+    },
+    {
+      "id": "05", "file": "05.webp",
+      "source_file": "codex-clipboard-9afef60c-a8cc-4c9f-8723-69354d460001.webp",
+      "role": "Lavender character, flowing silk and cloud silhouette",
+      "size": [240, 135], "format": "WEBP", "mode": "RGBA", "frames": 1, "alpha_extrema": [0, 255],
+      "bytes": 21650, "sha256": "cc3771efff7be62b2b7f2e5712033345ae531bd2cd10f481687e5420c41e3b18"
+    },
+    {
+      "id": "06", "file": "06.webp",
+      "source_file": "codex-clipboard-3f52c1fe-00d1-4d97-a2ee-e69b126b1628.webp",
+      "role": "Dark blue swirling fabric and broad gold lettering",
+      "size": [240, 135], "format": "WEBP", "mode": "RGBA", "frames": 1, "alpha_extrema": [0, 255],
+      "bytes": 18282, "sha256": "fd9172d62d6661146c9e0a30e6c4505603953e1f39a36b5b4d9ca917b3516aad"
+    },
+    {
+      "id": "07", "file": "07.webp",
+      "source_file": "codex-clipboard-ea02d1e7-f76f-4618-ba8e-539390936d72.webp",
+      "role": "Ice-blue character with sweeping water-like curves and centered action",
+      "size": [240, 111], "format": "WEBP", "mode": "RGB", "frames": 1,
+      "bytes": 6326, "sha256": "20549bdae67e307616467127aaea442c19fcce5ccf927c9d4fe02bb373ee03cf"
+    }
+  ]
+}
