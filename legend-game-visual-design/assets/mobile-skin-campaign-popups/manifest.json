@@ -1,0 +1,42 @@
+{
+  "source": "User-attached WebP references in upload order",
+  "category": "Mobile skin campaigns with irregular silhouettes and offer layouts",
+  "count": 5,
+  "images": [
+    {
+      "id": "01", "file": "01.webp",
+      "source_file": "codex-clipboard-a5d3c6cf-b6b3-4954-9dd0-7d05b304e57d.webp",
+      "role": "Ice-blue armor, a diagonal weapon and a vertical price plaque",
+      "size": [658, 304], "format": "WEBP", "mode": "RGB", "frames": 1,
+      "bytes": 48800, "sha256": "3c2cb242ae18b9407cfabff8dcfeff62b457840e32baedbb6b91b4a339caa265"
+    },
+    {
+      "id": "02", "file": "02.webp",
+      "source_file": "codex-clipboard-20f278b5-c69f-4961-9d97-6265dc3f0a04.webp",
+      "role": "Ice-themed collaboration with four labeled portraits and two actions",
+      "size": [658, 304], "format": "WEBP", "mode": "RGB", "frames": 1,
+      "bytes": 52542, "sha256": "3ab402a5400b395b908141616f5e18ff91de2055edd25c172865c6ff704e2b8a"
+    },
+    {
+      "id": "03", "file": "03.webp",
+      "source_file": "codex-clipboard-74a03e15-4b55-47ac-976f-2b150baedb93.webp",
+      "role": "Purple blade, ice-blue arcs and white vertical calligraphy",
+      "size": [658, 304], "format": "WEBP", "mode": "RGB", "frames": 1,
+      "bytes": 51392, "sha256": "656d0a6f7e79b660492380f7c8183175f0a5214ceb558aeca8fe8f800396af66"
+    },
+    {
+      "id": "04", "file": "04.webp",
+      "source_file": "codex-clipboard-68f71f7a-1e15-4149-85ad-1498d1604b8c.webp",
+      "role": "Warm stage lighting, red fabric and a horizontal price plaque",
+      "size": [240, 111], "format": "WEBP", "mode": "RGB", "frames": 1,
+      "bytes": 9530, "sha256": "cdd76f7493af68be318fbef64abb770b364b871b5c0d4d1467e3212dc4cd1bfe"
+    },
+    {
+      "id": "05", "file": "05.webp",
+      "source_file": "codex-clipboard-67986c06-2a04-40c2-a6c0-547cac7ae265.webp",
+      "role": "Jade-green foliage around a character and labeled rewards",
+      "size": [240, 111], "format": "WEBP", "mode": "RGB", "frames": 1,
+      "bytes": 7756, "sha256": "55ec00b6e1ca609671cbd35cb5b6156cd03dafd0306ab09e8c9779ddf1f16b2b"
+    }
+  ]
+}
