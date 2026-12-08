@@ -1,0 +1,68 @@
+{
+  "date": "2026-12-08",
+  "source": "User-attached WebP references, numbered in upload order",
+  "category": "Mobile themed and reward popups with irregular silhouettes",
+  "count": 6,
+  "images": [
+    {
+      "id": "01",
+      "file": "01.webp",
+      "source_file": "codex-clipboard-523a0592-38a4-455b-a345-bf3023f4e64e.webp",
+      "role": "Green character with an extended robe and a pale circular glow",
+      "size": [240, 107],
+      "format": "WEBP", "mode": "RGB", "frames": 1,
+      "bytes": 6890,
+      "sha256": "86fd942d8a45d5f70afb3654e4bfeb18696cdbbba57810533015b793a370c308"
+    },
+    {
+      "id": "02",
+      "file": "02.webp",
+      "source_file": "codex-clipboard-f0d26fa9-e2ca-4842-bd8c-19eafb4fc800.webp",
+      "role": "Central figure, red fan-shaped layers, and three aligned circular rewards",
+      "size": [240, 108],
+      "format": "WEBP", "mode": "RGB", "frames": 1,
+      "bytes": 7264,
+      "sha256": "789e9130aff655606f7f409074bb709b207a2427df6420b5f75d8cc24313043a"
+    },
+    {
+      "id": "03",
+      "file": "03.webp",
+      "source_file": "codex-clipboard-6f587bb1-abf1-4e62-89a6-bbbb8df5feaa.webp",
+      "role": "Angled gold display beside a horizontal item row",
+      "size": [240, 135],
+      "format": "WEBP", "mode": "RGB", "frames": 1,
+      "bytes": 5874,
+      "sha256": "f8dc7a82f53971aa5df034b8eb1e0db3d06bf4d7c3276904012f600ec9942862"
+    },
+    {
+      "id": "04",
+      "file": "04.webp",
+      "source_file": "codex-clipboard-d5a8c482-20b9-4ca1-b73c-23517604e08a.webp",
+      "role": "White-haired character, tapered gold arc, and right-side tabs",
+      "size": [240, 111],
+      "format": "WEBP", "mode": "RGB", "frames": 1,
+      "bytes": 6908,
+      "sha256": "ac5b2c8f2b26f0b347ad7f34a918855d1270251ab3106c82cd06fe120bfdf26e"
+    },
+    {
+      "id": "05",
+      "file": "05.webp",
+      "source_file": "codex-clipboard-93f42516-0b6a-4388-a731-f5fa635421f8.webp",
+      "role": "Dragon crest and a two-section teal offer column",
+      "size": [240, 111],
+      "format": "WEBP", "mode": "RGB", "frames": 1,
+      "bytes": 10904,
+      "sha256": "c7801527cddf4f3f8ce51b4eabd4f82f13eea2ec8aa2adc9f79b38e30b59d961"
+    },
+    {
+      "id": "06",
+      "file": "06.webp",
+      "source_file": "codex-clipboard-7a01dee7-5b6e-4581-9360-f67121a15abb.webp",
+      "role": "Blue-green theme art behind two paired reward panels",
+      "size": [240, 111],
+      "format": "WEBP", "mode": "RGB", "frames": 1,
+      "bytes": 19008,
+      "sha256": "9d5b2f38923e651146ba5e91324ed17e2355612b053fcebcc8de652cb39f374d"
+    }
+  ]
+}
