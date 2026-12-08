@@ -1,0 +1,56 @@
+{
+  "date": "2026-12-08",
+  "source": "User-attached WebP references, numbered in upload order",
+  "category": "Mobile tiered rewards and seasonal event popups with irregular silhouettes",
+  "count": 4,
+  "images": [
+    {
+      "id": "01",
+      "file": "01.webp",
+      "source_file": "codex-clipboard-39cda803-b5b5-49a4-ac67-30d17abc4919.webp",
+      "role": "Character and flame silhouette with three daily rewards and a vertical tier picker",
+      "size": [658, 296],
+      "format": "WEBP",
+      "mode": "RGB",
+      "frames": 1,
+      "bytes": 57350,
+      "sha256": "5d5036c1fdf1e9aadabd3d7c686a987f40ca7adaea6957d99308415238503597"
+    },
+    {
+      "id": "02",
+      "file": "02.webp",
+      "source_file": "codex-clipboard-12458e56-c928-4670-aa77-18df1f90dece.webp",
+      "role": "Fanned character cards in a different tier of the same offer as 01",
+      "size": [658, 296],
+      "format": "WEBP",
+      "mode": "RGB",
+      "frames": 1,
+      "bytes": 47828,
+      "sha256": "d1b6816d64651eddb168609e70276916f665eb0262586034849c2ee0c58b2dc3"
+    },
+    {
+      "id": "03",
+      "file": "03.webp",
+      "source_file": "codex-clipboard-a2ffd944-0696-4147-a365-845a20661728.webp",
+      "role": "Gold arc around a character and a straight reward row",
+      "size": [240, 135],
+      "format": "WEBP",
+      "mode": "RGB",
+      "frames": 1,
+      "bytes": 10070,
+      "sha256": "0408f45ab41399ba044ca3f45610b5198adfb83fde8a7ea749eaf14200f6aa24"
+    },
+    {
+      "id": "04",
+      "file": "04.webp",
+      "source_file": "codex-clipboard-2bd1d5dd-adb8-489e-814d-71ddd4339f05.webp",
+      "role": "Mounted seasonal warrior with a diagonal weapon and a red-gold sweep",
+      "size": [240, 135],
+      "format": "WEBP",
+      "mode": "RGB",
+      "frames": 1,
+      "bytes": 10668,
+      "sha256": "fecc056194336f077df286ce95c8a1b09c6f727dd30534288c3b735b27edba76"
+    }
+  ]
+}
