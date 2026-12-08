@@ -1,0 +1,56 @@
+{
+  "date": "2026-12-08",
+  "source": "User-attached WebP references, numbered in upload order",
+  "category": "Mobile event popups with irregular silhouettes and visual tension",
+  "count": 4,
+  "images": [
+    {
+      "id": "01",
+      "file": "01.webp",
+      "source_file": "codex-clipboard-77101a1a-68da-40c6-a637-1973e3141536.webp",
+      "role": "Flame sweep and diagonal weapon around a character offer",
+      "size": [658, 302],
+      "format": "WEBP",
+      "mode": "RGB",
+      "frames": 1,
+      "bytes": 79288,
+      "sha256": "f29bdafcd45fc66bd1eed41ceafd70e722107b4c533645a9853ee51d65a17898"
+    },
+    {
+      "id": "02",
+      "file": "02.webp",
+      "source_file": "codex-clipboard-260b1b09-8a84-4262-9cc7-3a069ace1a2b.webp",
+      "role": "Horizontal scroll supporting a character and an aligned reward row",
+      "size": [240, 135],
+      "format": "WEBP",
+      "mode": "RGB",
+      "frames": 1,
+      "bytes": 8002,
+      "sha256": "ece4e6177ff495a617b4a58c712defd6299d5c090ba9b0234f25ba24f1b288e5"
+    },
+    {
+      "id": "03",
+      "file": "03.webp",
+      "source_file": "codex-clipboard-ddd6ba2c-b854-4c54-8a3b-34bc72a8fefc.webp",
+      "role": "Teal and gold ribbon arcs joining two subjects with vertical lettering",
+      "size": [658, 304],
+      "format": "WEBP",
+      "mode": "RGB",
+      "frames": 1,
+      "bytes": 54162,
+      "sha256": "7ee5d9ee383ca7face461700159f6e7e3d6cc8f1742d7323dec935429e999a69"
+    },
+    {
+      "id": "04",
+      "file": "04.webp",
+      "source_file": "codex-clipboard-ea0c1e8c-d265-41db-b208-ef7169730749.webp",
+      "role": "Red and gold ring sweep around a central character and grouped rewards",
+      "size": [658, 304],
+      "format": "WEBP",
+      "mode": "RGB",
+      "frames": 1,
+      "bytes": 65470,
+      "sha256": "166551fa262eb2310876ed8a564645cf8ff5b6badd10a8f0e2b7b7721162e75a"
+    }
+  ]
+}
