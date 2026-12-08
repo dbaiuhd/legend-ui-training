@@ -1,0 +1,50 @@
+{
+  "date": "2026-12-08",
+  "source": "User-attached WebP references in upload order",
+  "category": "Mobile activity popups with irregular silhouettes and grouped actions",
+  "count": 6,
+  "images": [
+    {
+      "id": "01", "file": "01.webp",
+      "source_file": "codex-clipboard-7904c771-007d-497e-ad26-a936d1e3c246.webp",
+      "role": "Dark-armored character reveal with a diagonal weapon and warm vertical lettering",
+      "size": [240, 135], "format": "WEBP", "mode": "RGB", "frames": 1,
+      "bytes": 7984, "sha256": "fa1d88945b2de089a01214d1e3c3fc365e84d142e5c1b81e9e51e07b42f7a3b2"
+    },
+    {
+      "id": "02", "file": "02.webp",
+      "source_file": "codex-clipboard-9fce48c3-c503-45ab-8732-6558e20596d7.webp",
+      "role": "Blue orbiting reward display with two aligned actions",
+      "size": [240, 110], "format": "WEBP", "mode": "RGB", "frames": 1,
+      "bytes": 9398, "sha256": "2f3163c327d20a56c2d71bc1bd3abc9d0b533ae9273b78da0ddf3663194827a1"
+    },
+    {
+      "id": "03", "file": "03.webp",
+      "source_file": "codex-clipboard-fb906433-2256-41cb-a7ca-9a23e51de864.webp",
+      "role": "Gold branches and white antlers around a character and three aligned icons",
+      "size": [240, 138], "format": "WEBP", "mode": "RGB", "frames": 1,
+      "bytes": 9564, "sha256": "c839b697b6edb55dc06dffb95b0208cea7200c8a10af01efdcf2d2b92097e545"
+    },
+    {
+      "id": "04", "file": "04.webp",
+      "source_file": "codex-clipboard-80e09416-bb7f-4add-a9c6-c19beab8f3fd.webp",
+      "role": "Angular blue and gold character composition beside three activity columns",
+      "size": [240, 167], "format": "WEBP", "mode": "RGB", "frames": 1,
+      "bytes": 11340, "sha256": "9d69bd5ef272f4837530deb72a756f22022470ca72a0ed052bbaa275b7a81f41"
+    },
+    {
+      "id": "05", "file": "05.webp",
+      "source_file": "codex-clipboard-5fc538ef-ac2f-4112-be62-b7bd5dcc452b.webp",
+      "role": "Wide gold calligraphy, central character and low reward displays",
+      "size": [240, 135], "format": "WEBP", "mode": "RGB", "frames": 1,
+      "bytes": 8324, "sha256": "eb89beff4fdf8b5d28d87b3e8e3be432a3478a906d5820c3b47f24ed07353061"
+    },
+    {
+      "id": "06", "file": "06.webp",
+      "source_file": "codex-clipboard-8bd0e28f-b34a-45d8-95c8-10b8d4b1ad7a.webp",
+      "role": "Jade-toned character and surrounding medallions with two bottom actions",
+      "size": [240, 106], "format": "WEBP", "mode": "RGB", "frames": 1,
+      "bytes": 7686, "sha256": "635d48539f6bfa98bcd331102c83cebe48c7cae9ea17bc028b12d3c6f55f7d63"
+    }
+  ]
+}
