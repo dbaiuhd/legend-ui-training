@@ -10,6 +10,11 @@ When redesigning existing images:
 - For public-account banners, preserve a strong left-to-right reading path: brand/logo, main title, subtitle, character.
 
 
+## 传奇 APP 商店宣传五图
+
+制作商店宣传五图或成套展示提示词时，读取 [传奇 APP 商店宣传五图逐图笔记](legend-app-store-five-20261208.md)。这组样例以前四张的共用版式展示玩法，以第五张全幅攻城场景收尾。按各页卖点选择实际画面、角色和题字，画幅与安全区以目标商店及用户给定规格为准。
+
+
 ## Marketing And KV Style Directions
 
 Use one style direction at a time:

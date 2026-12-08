@@ -1,0 +1,68 @@
+{
+  "date": "2026-12-08",
+  "source": "User-attached PNG references, numbered in upload order",
+  "category": "Legend app store five-image promotional set",
+  "count": 5,
+  "images": [
+    {
+      "id": "01",
+      "file": "01.png",
+      "source_file": "codex-clipboard-133b7629-a64f-4dd8-8c6e-e76f37cbc07a.png",
+      "role": "Ground loot beams with an equipment inset and a right-side warrior",
+      "size": [888, 501],
+      "format": "PNG",
+      "mode": "RGB",
+      "frames": 1,
+      "bytes": 1007415,
+      "sha256": "b60e6bc859c4ba832474d66eade0fc608fa16993b0c93077d8948e70ec8b15ee"
+    },
+    {
+      "id": "02",
+      "file": "02.png",
+      "source_file": "codex-clipboard-407d0c6d-4471-48a9-9c64-bf934be06787.png",
+      "role": "Login weapon offer with two color-coded sword cards and a mounted warrior",
+      "size": [891, 503],
+      "format": "PNG",
+      "mode": "RGB",
+      "frames": 1,
+      "bytes": 1005923,
+      "sha256": "e7a4a60e53543fc7960b627c337bea5e756d77e6f645625acfc35ee6e0fe2635"
+    },
+    {
+      "id": "03",
+      "file": "03.png",
+      "source_file": "codex-clipboard-132e6423-105c-4eb5-a696-4a616c3c75cc.png",
+      "role": "Battle-tiger advancement with paired stage labels and stat bars",
+      "size": [885, 504],
+      "format": "PNG",
+      "mode": "RGB",
+      "frames": 1,
+      "bytes": 968448,
+      "sha256": "5dfbebc793d8de00cb4261a289825d5140c552db28f76966746f19c76fcf7532"
+    },
+    {
+      "id": "04",
+      "file": "04.png",
+      "source_file": "codex-clipboard-1115e739-1d72-48e4-99b5-0053da627dab.png",
+      "role": "Central winged equipment showcase with surrounding gear sets",
+      "size": [885, 499],
+      "format": "PNG",
+      "mode": "RGB",
+      "frames": 1,
+      "bytes": 982502,
+      "sha256": "238d33cbb966986333899e49e4efe115ae4121b31cd64dde14b07d6220728f34"
+    },
+    {
+      "id": "05",
+      "file": "05.png",
+      "source_file": "codex-clipboard-63fe3563-b6c8-4890-aa64-19c28b117102.png",
+      "role": "Full-bleed siege key visual with recurring characters and a luminous city gate",
+      "size": [890, 504],
+      "format": "PNG",
+      "mode": "RGB",
+      "frames": 1,
+      "bytes": 964833,
+      "sha256": "bf9bfe9a57ad3694c2fbf97f0bb260064ff047ee93aa834809dbbad4c6024ad1"
+    }
+  ]
+}
