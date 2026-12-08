@@ -1,0 +1,80 @@
+{
+  "date": "2026-12-08",
+  "source": "User-attached WebP references, numbered in upload order",
+  "category": "Mobile themed offers and events with irregular silhouettes",
+  "count": 8,
+  "images": [
+    {
+      "id": "01",
+      "file": "01.webp",
+      "source_file": "codex-clipboard-8738eee8-698d-417a-b1db-0d7d0e30784e.webp",
+      "role": "Green character, gold curved base, and three reward columns",
+      "size": [240, 108], "format": "WEBP", "mode": "RGB", "frames": 1,
+      "bytes": 7750,
+      "sha256": "db5b70b3c5187f154fc34d42cca02692793ca868abde94e193cde00ce371b3df"
+    },
+    {
+      "id": "02",
+      "file": "02.webp",
+      "source_file": "codex-clipboard-5ac7dbbb-611a-4e93-b371-b11aabc29e96.webp",
+      "role": "Black and gold character offer with a centered title and action",
+      "size": [240, 109], "format": "WEBP", "mode": "RGB", "frames": 1,
+      "bytes": 4984,
+      "sha256": "58b128ea46c817d85c9db5bec521dc2fbfbc6c47083bbdee4600fef4121b0484"
+    },
+    {
+      "id": "03",
+      "file": "03.webp",
+      "source_file": "codex-clipboard-77407943-4e4e-4d5d-bc73-c1eeb18e306a.webp",
+      "role": "Purple centerpiece and grouped circular rewards",
+      "size": [240, 108], "format": "WEBP", "mode": "RGB", "frames": 1,
+      "bytes": 7660,
+      "sha256": "2549b387d09167ac6a877b54ff88de1216e3dbba178a5976b585e96032d3afd0"
+    },
+    {
+      "id": "04",
+      "file": "04.webp",
+      "source_file": "codex-clipboard-668903c6-0936-4cee-aeb6-95cb2cce09d3.webp",
+      "role": "Golden beast and coins around a red offer panel",
+      "size": [240, 111], "format": "WEBP", "mode": "RGB", "frames": 1,
+      "bytes": 7274,
+      "sha256": "acaf02d26859f960c3e052ee04e2e4c69432491ae1cbecd2877dcb900d849b4b"
+    },
+    {
+      "id": "05",
+      "file": "05.webp",
+      "source_file": "codex-clipboard-6e7a06a6-086c-4048-bc76-b3eb474d10b5.webp",
+      "role": "Fall leaves, red fabric, and three horizontally aligned reward groups",
+      "size": [240, 111], "format": "WEBP", "mode": "RGB", "frames": 1,
+      "bytes": 6874,
+      "sha256": "93f5e541321b968d189f94504b5d0fa9b1ab4eb0a41cb3f3820b22dd81c54b56"
+    },
+    {
+      "id": "06",
+      "file": "06.webp",
+      "source_file": "codex-clipboard-89042850-b8fc-4336-ba64-0986e28666ba.webp",
+      "role": "Lavender character and a gold arc framing compact copy",
+      "size": [240, 109], "format": "WEBP", "mode": "RGB", "frames": 1,
+      "bytes": 7690,
+      "sha256": "ae58ad53dc1b076c4e619690133936744012b36f002bc873e3f516416ee0fdd0"
+    },
+    {
+      "id": "07",
+      "file": "07.webp",
+      "source_file": "codex-clipboard-d7eeb77b-6691-41e0-9179-c502e1a39252.webp",
+      "role": "Black and gold character, vertical lettering, and three aligned benefit rows",
+      "size": [240, 117], "format": "WEBP", "mode": "RGB", "frames": 1,
+      "bytes": 6130,
+      "sha256": "a9606a84eaaf60add1a5121cfba8d087e423c80225bf6e247f561b2c1723c26f"
+    },
+    {
+      "id": "08",
+      "file": "08.webp",
+      "source_file": "codex-clipboard-74af07ee-cafe-444a-bb7b-40bd7cbf14a1.webp",
+      "role": "Cool ink-like silhouette with white lettering and luminous curves",
+      "size": [240, 117], "format": "WEBP", "mode": "RGB", "frames": 1,
+      "bytes": 7322,
+      "sha256": "b9b8d80849a701b9656a34bf4cba7ded90b1e03a6f5a06abf020d962453d6ab4"
+    }
+  ]
+}
