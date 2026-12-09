@@ -1,0 +1,28 @@
+{
+  "source": "User-attached PNG screenshots in upload order",
+  "category": "Legend mobile red-and-gold privilege, prize pool and card-flip event popups",
+  "count": 3,
+  "images": [
+    {
+      "id": "01", "file": "01.png",
+      "source_file": "codex-clipboard-980fac67-4c50-471d-9223-5587c5db65cd.png",
+      "role": "Privilege claim popup with a red-robed character and four rewards",
+      "size": [1033, 494], "format": "PNG", "mode": "RGB", "frames": 1,
+      "bytes": 926374, "sha256": "eed30f333a991544ca84fc7887a0fb178f58961f43b644f511cda392b273b2a2"
+    },
+    {
+      "id": "02", "file": "02.png",
+      "source_file": "codex-clipboard-3a8cc1dd-7549-4e22-b781-08304fb769f9.png",
+      "role": "Blue diamond prize pool, number slots, and tiered reward preview",
+      "size": [957, 544], "format": "PNG", "mode": "RGB", "frames": 1,
+      "bytes": 965110, "sha256": "4c28b1d237c76119bbb96226cf47ac5eab4679e7e92e9860bb2601c5701f450b"
+    },
+    {
+      "id": "03", "file": "03.png",
+      "source_file": "codex-clipboard-9bf5f8b6-4c46-40a6-927c-1d6eb04b9dab.png",
+      "role": "Card-flip activity with a score-based reward table and nine card backs",
+      "size": [894, 545], "format": "PNG", "mode": "RGB", "frames": 1,
+      "bytes": 808581, "sha256": "4fe67ee307865316328efaa9ac2fcf9e028ceabd086f9a7d06dbee9fae150162"
+    }
+  ]
+}
