@@ -1,0 +1,58 @@
+{
+  "source": "User-attached PNG screenshots in upload order",
+  "category": "Legend gift popups with irregular silhouettes and display lettering",
+  "count": 7,
+  "images": [
+    {
+      "id": "01", "file": "01.png",
+      "source_file": "codex-clipboard-5d0bc86e-a961-4c87-b0ef-397c22461fba.png",
+      "role": "Second continent gift with an armored portrait and battle pedestal",
+      "size": [1460, 770], "format": "PNG", "mode": "RGB", "frames": 1,
+      "bytes": 1920700, "sha256": "1e1a4d0c1ac188f4d5b8a86ff9b4eb43686c8a672addd144f165b39a9c68d9d3"
+    },
+    {
+      "id": "02", "file": "02.png",
+      "source_file": "codex-clipboard-18844668-18f9-49a4-9a19-b23ef10a93bf.png",
+      "role": "First continent gift with floral portrait and tier tabs",
+      "related_asset": "../mobile-offer-popups-20261201/08.webp",
+      "source_relation": "Same gift theme and different capture with visible tier tabs and a different claim state",
+      "size": [1512, 776], "format": "PNG", "mode": "RGB", "frames": 1,
+      "bytes": 1982847, "sha256": "d7e9df47783245062d33a049de8ae76d5b1ce854647449a7f1d7427312dc2477"
+    },
+    {
+      "id": "03", "file": "03.png",
+      "source_file": "codex-clipboard-4a717706-ca54-4c3d-b16b-976a98e72c63.png",
+      "role": "Fourth continent gift with swordswoman and extended mounted preview silhouettes",
+      "size": [1738, 816], "format": "PNG", "mode": "RGB", "frames": 1,
+      "bytes": 2217376, "sha256": "1bf098d2b1eb472b4fbba33c8bd26035df80a88e73638be9e5daff1bb1a3ed0c"
+    },
+    {
+      "id": "04", "file": "04.png",
+      "source_file": "codex-clipboard-05c9501a-89f3-4a8d-9a7d-5458be1cbf24.png",
+      "role": "Third continent gift with purple costume and a cyan diagonal summon effect",
+      "size": [1622, 790], "format": "PNG", "mode": "RGB", "frames": 1,
+      "bytes": 2058970, "sha256": "09dc5f025b3fbdb738f6a68f3dea89ed5b3b6a22552448ef71e8974bd89352cf"
+    },
+    {
+      "id": "05", "file": "05.png",
+      "source_file": "codex-clipboard-b380b804-345a-472b-bd9a-e1f06da1e19e.png",
+      "role": "Six Paths gift with a six-node draw wheel and aligned purchase rows",
+      "size": [1555, 930], "format": "PNG", "mode": "RGB", "frames": 1,
+      "bytes": 2564746, "sha256": "5fea228634c716e0e7a1a8cd8e5e15638336c0a4dd69057671f74a5ae9831977"
+    },
+    {
+      "id": "06", "file": "06.png",
+      "source_file": "codex-clipboard-00a70136-6cdb-4fa6-8cd0-64ae65cb4276.png",
+      "role": "War God transformation gift with gold and green flame arcs and matching lettering",
+      "size": [1602, 941], "format": "PNG", "mode": "RGB", "frames": 1,
+      "bytes": 2841807, "sha256": "7c46a1b74a02f1ea0c81d1e03284aadaf7f286f79525fec934e1acbfb6e33847"
+    },
+    {
+      "id": "07", "file": "07.png",
+      "source_file": "codex-clipboard-8ad296f1-8a55-4475-8841-5c5d6398c6b7.png",
+      "role": "Divine privilege gift with a sculpted gold figure and a four-tier purchase matrix",
+      "size": [1434, 819], "format": "PNG", "mode": "RGB", "frames": 1,
+      "bytes": 1982332, "sha256": "5d10599bb57ce18c4446fcaff845226607c30faf6bbc894b6599e482db3026a9"
+    }
+  ]
+}

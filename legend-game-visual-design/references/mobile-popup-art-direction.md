@@ -12,6 +12,7 @@
 | 节庆总入口，内容重复而操作共用 | 一侧用同形牌组织各项内容，另一侧由角色和道具撑开外沿，主操作沿底部落位。 | [假日前奏](../assets/mobile-character-festival-popups-20261208/02.webp) |
 | 奖励环绕或底部双入口 | 环绕奖励沿主题弧线成组，标签紧贴各自图标。双入口有共用基线，保留稳定间距并用动作文字区分。 | [水浪福利](../assets/mobile-character-festival-popups-20261208/04.webp) · [冰雪祈愿](../assets/mobile-skin-campaign-popups/02.webp) |
 | 分档奖池或翻牌，规则与状态较多 | 保持内部分栏规整。分档奖池用大宝物配固定列位的奖表。翻牌让牌阵、点数和玩法说明相邻，并为奖励表和结算保留各自区域。 | [钻石宝彩](../assets/legend-red-gold-activity-popups-20261209/02.png) · [翻翻乐](../assets/legend-red-gold-activity-popups-20261209/03.png) |
+| 大陆切档、变身直售、抽奖加购买、四档特权 | 按内容选用立绘与战斗台、双侧焰流或火纹底片形成异形外沿，内部保留奖格、状态和按钮的对齐线。 | [七张传奇礼包的轮廓与字形](legend-irregular-gift-popup-lettering-20261209.md) |
 
 从其余已归档示例中按题材补选。[异形外轮廓参考](approved-activity-systems-20261117.md#主题弹窗的异形外轮廓)
 
