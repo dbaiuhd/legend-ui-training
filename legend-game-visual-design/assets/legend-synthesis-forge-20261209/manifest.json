@@ -1,0 +1,35 @@
+{
+  "source": "User-attached PNG screenshots in upload order",
+  "category": "Legend synthesis and forging, focused on the right-side crafting area",
+  "count": 4,
+  "images": [
+    {
+      "id": "01", "file": "01.png",
+      "source_file": "codex-clipboard-a204f434-e846-42e4-84c2-b953c60b9d8e.png",
+      "role": "Single-material synthesis with success rate and currency cost",
+      "size": [1061, 642], "format": "PNG",
+      "bytes": 915221, "sha256": "07a90fb44c250c8b3e157b7b51a8af17d21b3a3862358b30f468169319d47fe1"
+    },
+    {
+      "id": "02", "file": "02.png",
+      "source_file": "codex-clipboard-10636a3f-4e6e-477a-9c49-8801bdf126b5.png",
+      "role": "Two-input equipment synthesis with a plus sign and upward arrow",
+      "size": [984, 617], "format": "PNG",
+      "bytes": 964252, "sha256": "11bbe3984518bfec34b7c570837812def9c5fefab2b934a31ee0b9a921700e6e"
+    },
+    {
+      "id": "03", "file": "03.png",
+      "source_file": "codex-clipboard-3fd4cf72-cb98-4da0-80db-7851a4b5439a.png",
+      "role": "Special-ring synthesis with one centered material",
+      "size": [990, 628], "format": "PNG",
+      "bytes": 922202, "sha256": "75ff546087fd2f40a06a5325b3f7988bb56f65b5ac1cb6bf138a9ed175b5f501"
+    },
+    {
+      "id": "04", "file": "04.png",
+      "source_file": "codex-clipboard-232a7cda-9d9a-4af0-ba0f-b2d4e1f15ca2.png",
+      "role": "Branching forge with two material nodes and a larger result node",
+      "size": [1029, 637], "format": "PNG",
+      "bytes": 840550, "sha256": "22a4df67976f3a1b6fbd09100818cfa53ad91f91ccb2e5ba802f00b39474aea0"
+    }
+  ]
+}
