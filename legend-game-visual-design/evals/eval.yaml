@@ -1,0 +1,28 @@
+# 评测配置的结构版本。
+schema_version: v1alpha1
+
+environment:
+  # 用文字模拟参考图的可见内容，在本机运行。
+  type: none
+
+skills:
+  - source: local_path
+    path: .
+    include: [SKILL.md, "references/**"]
+
+engine:
+  # 使用本机配置的 Codex。
+  name: codex
+
+cases:
+  # 固定用例，相对技能目录。
+  files:
+    - evals/cases/style-scope.yaml
+    - evals/cases/prototype-states.yaml
+    - evals/cases/irregular-outline.yaml
+  defaults:
+    timeout_seconds: 90
+
+report:
+  # 保留可复查的结果与报告。
+  formats: [json, html]
