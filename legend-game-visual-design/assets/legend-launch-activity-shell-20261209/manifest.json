@@ -1,0 +1,63 @@
+{
+  "source": "User-attached PNG screenshots in upload order",
+  "category": "Legend launch event pages sharing a dragon-frame shell",
+  "count": 8,
+  "images": [
+    {
+      "id": "01", "file": "01.png",
+      "source_file": "codex-clipboard-a73e2e98-29ed-44f7-9007-f50ad42c815b.png",
+      "role": "Login rewards with a two-row calendar and larger day-seven reward",
+      "size": [959, 637], "format": "PNG", "mode": "RGB", "frames": 1,
+      "bytes": 993546, "sha256": "31e8016714121906f4a41bfa7bea50469b841295daf4b42d96f8fd3cdd72da94"
+    },
+    {
+      "id": "02", "file": "02.png",
+      "source_file": "codex-clipboard-7e05f2da-cc58-458a-8e75-a8cf0f1f281e.png",
+      "role": "Daily offers with three aligned price and reward tiers",
+      "size": [1016, 624], "format": "PNG", "mode": "RGB", "frames": 1,
+      "bytes": 852843, "sha256": "349f4569db4c1866fce8fdfa1632d44a3540981c8b085158ddb9e4aafad884e9"
+    },
+    {
+      "id": "03", "file": "03.png",
+      "source_file": "codex-clipboard-cfca8e4f-2833-46ba-9b34-811a52d6d9fa.png",
+      "role": "Rebate activity with a shared bonus and three purchase tiers",
+      "size": [984, 650], "format": "PNG", "mode": "RGB", "frames": 1,
+      "bytes": 972277, "sha256": "19a32e8d459d0d0ac976ad40b667e03123528a958d4e4f9b4501e1de19e51179"
+    },
+    {
+      "id": "04", "file": "04.png",
+      "source_file": "codex-clipboard-1259d949-1292-4b74-bfa7-1d4d04b4638f.png",
+      "role": "Battle-spirit offers on shield-shaped tier plates",
+      "size": [989, 645], "format": "PNG", "mode": "RGB", "frames": 1,
+      "bytes": 846927, "sha256": "a9791aba171ebedb4bc33c432ed9a4de54ae5e38dba4da1899104192465ddf4c"
+    },
+    {
+      "id": "05", "file": "05.png",
+      "source_file": "codex-clipboard-cd81eb03-d6db-4aac-bbc5-3b8102f67aac.png",
+      "role": "Artifact tier preview above a material offer and synthesis link",
+      "size": [1030, 623], "format": "PNG", "mode": "RGB", "frames": 1,
+      "bytes": 974076, "sha256": "7858d348d5db865d18e020738b23108f3c268efc1e94b5e351d95693af1b0d82"
+    },
+    {
+      "id": "06", "file": "06.png",
+      "source_file": "codex-clipboard-029887dd-436d-40a7-9b0c-aa4f330f27cb.png",
+      "role": "Cumulative artifact purchase milestones and claim rows",
+      "size": [1004, 646], "format": "PNG", "mode": "RGB", "frames": 1,
+      "bytes": 1016802, "sha256": "47ee48ee30ad5c6be4a2486a10f86de5805d226ec47bb3758e6500c946c2bf1e"
+    },
+    {
+      "id": "07", "file": "07.png",
+      "source_file": "codex-clipboard-c3aa885f-ad63-45de-b85f-bb754ce7f22c.png",
+      "role": "Guild siege with paired characters, rewards, and event entry",
+      "size": [1103, 659], "format": "PNG", "mode": "RGB", "frames": 1,
+      "bytes": 1096473, "sha256": "4a2a23de0ced137bd06774d571eb30fa5a580c65f621a11f3b49c7597434b887"
+    },
+    {
+      "id": "08", "file": "08.png",
+      "source_file": "codex-clipboard-2f2c4c70-842f-421e-8d41-3be6ed512b6b.png",
+      "role": "Level offer tabs with a chest showcase and selected-tier rewards",
+      "size": [1043, 671], "format": "PNG", "mode": "RGB", "frames": 1,
+      "bytes": 1138575, "sha256": "f83cb42ca988d78e3368f4a04afd7b133c718cbf5e2718d89c802cbd98d82d03"
+    }
+  ]
+}
