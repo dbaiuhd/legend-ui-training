@@ -1,0 +1,21 @@
+{
+  "source": "User-attached PNG screenshots in upload order",
+  "category": "Legend character rebirth and level advancement in a shared gold dragon frame",
+  "count": 2,
+  "images": [
+    {
+      "id": "01", "file": "01.png",
+      "source_file": "codex-clipboard-8f1c1d7a-b819-4463-9de7-ef17bf7c0a6b.png",
+      "role": "Character rebirth with portrait, attribute increments, and regional cap state",
+      "size": [2560, 1279], "format": "PNG", "mode": "RGB", "frames": 1,
+      "bytes": 4044230, "sha256": "b25c90b614ce62433726e3ad7130b01fbd922bbfba9f670ba460e58e344670a4"
+    },
+    {
+      "id": "02", "file": "02.png",
+      "source_file": "codex-clipboard-86b4f2ec-744b-4c2f-a901-2ccb743da98f.png",
+      "role": "Character level advancement with doorway artwork and three aligned upgrade tiers",
+      "size": [1637, 949], "format": "PNG", "mode": "RGB", "frames": 1,
+      "bytes": 2662598, "sha256": "a46babed8ca2c6eff5b5bad6773d7664574909b33cfc82548acb994e678e6cfa"
+    }
+  ]
+}
