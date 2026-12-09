@@ -1,0 +1,35 @@
+{
+  "source": "User-attached screenshots in upload order",
+  "category": "Legend item and equipment upgrades, forging, and form activation",
+  "count": 4,
+  "images": [
+    {
+      "id": "01", "file": "01.png",
+      "source_file": "codex-clipboard-0897bdd8-5820-4091-af84-df3decec3a45.png",
+      "role": "Fire-themed progression with current and next-stage attributes",
+      "size": [773, 514], "format": "PNG", "mode": "RGB", "frames": 1,
+      "bytes": 646896, "sha256": "473f6b1c0a5203a3fd0b18e7052700b95a028298587e04377a2b70dfd08273df"
+    },
+    {
+      "id": "02", "file": "02.png",
+      "source_file": "codex-clipboard-067e9046-159a-4b9e-b5ce-9e8b9f6e199e.png",
+      "role": "Sword and armor forge with equipment selection and resource requirements",
+      "size": [664, 447], "format": "PNG", "mode": "RGB", "frames": 1,
+      "bytes": 487273, "sha256": "e00f8ad90ac31b70077f5219a01fbf8f8487e1317a99f34a73f43a59a6d12e33"
+    },
+    {
+      "id": "03", "file": "03.webp",
+      "source_file": "codex-clipboard-0b6ff78d-37df-4057-9245-1cdfeec98769.webp",
+      "role": "Special forge with a fire-ring focus and two material slots",
+      "size": [658, 468], "format": "WEBP", "mode": "RGB", "frames": 1,
+      "bytes": 88334, "sha256": "22efe31fd90a30a66087ae5bad5a1e3e60dec32dfe6ab53a980faf1c3a3ab8b8"
+    },
+    {
+      "id": "04", "file": "04.webp",
+      "source_file": "codex-clipboard-31c2538a-9396-46ed-9ea6-8fffb205d229.webp",
+      "role": "Form activation with one preview and four aligned option slots",
+      "size": [658, 422], "format": "WEBP", "mode": "RGBA", "frames": 1,
+      "bytes": 71078, "sha256": "074658bf31af528f3c9d7187508b638ffd0322fb1568493fb21daa3d1da969a2"
+    }
+  ]
+}
