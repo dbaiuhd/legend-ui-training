@@ -18,7 +18,7 @@ description: Design, analyze, and write image prompts for Chinese Legend/Mir gam
 | 当前任务 | 必须读取 | 按需补充 |
 | --- | --- | --- |
 | 标准功能窗口、边框、按钮、奖励列表、聊天框、背包格、九宫格 | [functional-ui-design.md](references/functional-ui-design.md) | 单个组件读取 [UI 组件板](references/huaban-87590395-legend-ui-popup-board.md)；成套弹窗读取 [成套 UI 板](references/huaban-90162179-legend-ui-popup-board.md) |
-| 装备与物品提升，包括合成、强化锻造、属性进阶、形态激活、星级与符文套装进度 | [装备提升与合成锻造参考](references/legend-synthesis-forge-20261209.md)，按操作和预期结果选图 | 小型合成窗补充经典界面规则，圆盘与属性对比按需补充对应规则 |
+| 装备与物品提升，包括合成、强化锻造、属性进阶、升星、形态与古宝激活、符文套装进度 | [装备提升与合成锻造参考](references/legend-synthesis-forge-20261209.md)，按操作和预期结果选图 | 小型合成窗补充经典界面规则，圆盘与属性对比按需补充对应规则 |
 | 圆盘养成、八卦、神器镶嵌 | [approved-ui-story-20261110.md](references/approved-ui-story-20261110.md) 的圆盘规则与原图 01–05 | 圆盘嵌入标准窗时补充功能窗口规则 |
 | 剧情任务、NPC功能、专属装备、功法、秘境解锁 | [approved-ui-story-20261110.md](references/approved-ui-story-20261110.md) 的剧情规则与相关原图 06–18 | 出现常规按钮、道具槽等组件时补充对应 UI 规则 |
 | 武神养成、装备展示、五行礼包、主题特权弹窗、元素切换、跨服地图宣战 | [approved-themed-ui-20261117.md](references/approved-themed-ui-20261117.md)，按类别查看相关原图 | 属性表、列表与常规控件补充功能窗口规则；圆盘补充既有圆盘规则 |

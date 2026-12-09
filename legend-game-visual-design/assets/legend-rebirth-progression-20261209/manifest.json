@@ -1,0 +1,28 @@
+{
+  "source": "User-attached PNG screenshots in upload order",
+  "category": "Legend equipment enhancement, star upgrades, and ancient treasure activation in the rebirth system",
+  "count": 3,
+  "images": [
+    {
+      "id": "01", "file": "01.png",
+      "source_file": "codex-clipboard-572f00c6-c7d4-4321-8c41-597bb069bce9.png",
+      "role": "Equipment enhancement with current and next-level attributes around a central item",
+      "size": [996, 638], "format": "PNG", "mode": "RGB", "frames": 1,
+      "bytes": 976526, "sha256": "f17301b1bca77b8ac4bf402913cbbe4c013e164ad66c703784baeca6c0578eb0"
+    },
+    {
+      "id": "02", "file": "02.png",
+      "source_file": "codex-clipboard-1cc31869-7652-4404-9c93-32e6c49b2de0.png",
+      "role": "Equipment slot star upgrades with a star track and next-stage benefits",
+      "size": [1034, 644], "format": "PNG", "mode": "RGB", "frames": 1,
+      "bytes": 988652, "sha256": "7509792240f7d9f288575dc369572e51dff25c107e626ad419ad4c3335df453e"
+    },
+    {
+      "id": "03", "file": "03.png",
+      "source_file": "codex-clipboard-0abccad5-76d8-4b05-a31b-5b1dae82dab9.png",
+      "role": "Ancient treasure categories, item preview and activation, and set bonuses",
+      "size": [1040, 622], "format": "PNG", "mode": "RGB", "frames": 1,
+      "bytes": 1044986, "sha256": "cf0dde3b74f440352c708ce44855b8bbd879b547bcc0f2ad424bae5b887dfb2a"
+    }
+  ]
+}
