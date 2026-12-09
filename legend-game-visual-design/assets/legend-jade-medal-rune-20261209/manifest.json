@@ -1,0 +1,28 @@
+{
+  "source": "User-attached PNG screenshots in upload order",
+  "category": "Legend jade upgrade, medal progression, and rune set progress in a shared shell",
+  "count": 3,
+  "images": [
+    {
+      "id": "01", "file": "01.png",
+      "source_file": "codex-clipboard-95325fef-b106-4ebf-8472-a39be7fa4054.png",
+      "role": "Jade preview centered between paired attribute comparisons",
+      "size": [1051, 620], "format": "PNG", "mode": "RGB", "frames": 1,
+      "bytes": 979446, "sha256": "c356d3d9e488ac5481441e99be9bfb98cef12e21b2d366cc549220536aaacd27"
+    },
+    {
+      "id": "02", "file": "02.png",
+      "source_file": "codex-clipboard-415caa14-2cbc-47d4-9937-3b55f4e324e5.png",
+      "role": "Medal display beside star progression and attribute comparison",
+      "size": [1078, 624], "format": "PNG", "mode": "RGB", "frames": 1,
+      "bytes": 834792, "sha256": "bdbf4eed6cd1a9447571117283dd04c6bdfd684e5a020ed7ef3650c99f24064b"
+    },
+    {
+      "id": "03", "file": "03.png",
+      "source_file": "codex-clipboard-0e071e02-61dd-4b0d-a10e-e865ef536bcc.png",
+      "role": "Segmented rune set reveal with resonance totals",
+      "size": [1022, 618], "format": "PNG", "mode": "RGB", "frames": 1,
+      "bytes": 848313, "sha256": "850e824607ba5b444f403c1d6c0b38a0642e40d756942f11d753295681e195b8"
+    }
+  ]
+}
