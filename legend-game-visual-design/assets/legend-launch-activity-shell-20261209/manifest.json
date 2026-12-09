@@ -1,7 +1,7 @@
 {
-  "source": "User-attached PNG screenshots in upload order",
+  "source": "Two batches of user-attached PNG screenshots, in upload order within each batch",
   "category": "Legend launch event pages sharing a dragon-frame shell",
-  "count": 8,
+  "count": 15,
   "images": [
     {
       "id": "01", "file": "01.png",
@@ -58,6 +58,55 @@
       "role": "Level offer tabs with a chest showcase and selected-tier rewards",
       "size": [1043, 671], "format": "PNG", "mode": "RGB", "frames": 1,
       "bytes": 1138575, "sha256": "f83cb42ca988d78e3368f4a04afd7b133c718cbf5e2718d89c802cbd98d82d03"
+    },
+    {
+      "id": "09", "file": "09.png",
+      "source_file": "codex-clipboard-9306bb85-784a-43db-8c46-71872defd259.png",
+      "role": "Welfare bosses with three thresholds and per-tier actions",
+      "size": [1037, 652], "format": "PNG", "mode": "RGB", "frames": 1,
+      "bytes": 955811, "sha256": "10d8deeda0c596541258c81dfb28c12c4ebc2731c9e62444af9f605dd34ebfc0"
+    },
+    {
+      "id": "10", "file": "10.png",
+      "source_file": "codex-clipboard-8e4e28f9-481c-4505-bf1c-0567e7ba52ca.png",
+      "role": "Rebirth milestones with repeated reward rows",
+      "size": [990, 630], "format": "PNG", "mode": "RGB", "frames": 1,
+      "bytes": 1029451, "sha256": "c506f9c9f7042cf9845d1eae26e2d00ebfbbf4cd4a09614670623b5fc5a6ddcb"
+    },
+    {
+      "id": "11", "file": "11.png",
+      "source_file": "codex-clipboard-39b3cf9b-4359-43db-9c22-d436ff3b1f7e.png",
+      "role": "Seven-day recharge with two amount tabs and a separate streak reward",
+      "size": [1007, 640], "format": "PNG", "mode": "RGB", "frames": 1,
+      "bytes": 1078615, "sha256": "28836b505ca994049a46ad4635b2c447d7663fe7acdbee1080c32f6e98ac4fe3"
+    },
+    {
+      "id": "12", "file": "12.png",
+      "source_file": "codex-clipboard-2cdce18b-916d-4a8e-9e26-4826a2161081.png",
+      "role": "98 recharge streak, equipment showcase, and daily milestones",
+      "size": [1048, 622], "format": "PNG", "mode": "RGB", "frames": 1,
+      "bytes": 1079465, "sha256": "c0a86186688c8b8aac5cd3f7c1b831ba9a4817538d9a3ad1e3d75bec3069f912"
+    },
+    {
+      "id": "13", "file": "13.png",
+      "source_file": "codex-clipboard-97e18f9f-6fd7-46a2-94d3-4af5a2100bc3.png",
+      "role": "Daily cumulative recharge with day progress and amount tiers",
+      "size": [1018, 640], "format": "PNG", "mode": "RGB", "frames": 1,
+      "bytes": 990840, "sha256": "a3c1cc853f0280dce527da0bf19536adf5cec21b03795539510debfb3cefb505"
+    },
+    {
+      "id": "14", "file": "14.png",
+      "source_file": "codex-clipboard-2e3fd284-c9af-44e2-96d4-540f9460d2f0.png",
+      "role": "Lifetime cumulative recharge with per-tier progress bars",
+      "size": [1029, 656], "format": "PNG", "mode": "RGB", "frames": 1,
+      "bytes": 1078307, "sha256": "75d48138759651f54d79489ef16a3a2e8613798901f36c7a2381ed2fb120478e"
+    },
+    {
+      "id": "15", "file": "15.png",
+      "source_file": "codex-clipboard-fffcf74f-de13-484e-ba9c-5fca395c9985.png",
+      "role": "Online reward milestones with fixed columns for time, rewards, and status",
+      "size": [1007, 673], "format": "PNG", "mode": "RGB", "frames": 1,
+      "bytes": 1058287, "sha256": "bae4379945b8ade3641e38d3787cb5b1158506a8ea5e4d2640e6fda51f526ca5"
     }
   ]
 }
