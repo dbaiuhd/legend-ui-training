@@ -1,4 +1,4 @@
 interface:
   display_name: "Legend Game Visual Design"
-  short_description: "Legend promo ads, KVs, and prompts"
-  default_prompt: "Use $legend-game-visual-design to analyze or redesign a Legend/Mir promotional image, automatically applying the bundled local Huaban buy-traffic reference samples while preserving protected layout anchors and improving hierarchy, readability, color, and conversion appeal."
+  short_description: "传奇手游界面设计、异形礼包弹窗、标题字形与生图提示词优化"
+  default_prompt: "用 $legend-game-visual-design 根据我的原型和参考图设计传奇手游界面，保留功能、文案和状态，结合主题构思轮廓、字形与光色，给我一份可直接使用的完整生图提示词。"
