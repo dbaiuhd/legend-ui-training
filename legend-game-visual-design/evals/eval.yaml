@@ -8,7 +8,7 @@ environment:
 skills:
   - source: local_path
     path: .
-    include: [SKILL.md, "references/**"]
+    include: [SKILL.md, "references/**", "assets/clean-popup-20261215/**"]
 
 engine:
   # 使用本机配置的 Codex。
@@ -20,6 +20,10 @@ cases:
     - evals/cases/style-scope.yaml
     - evals/cases/prototype-states.yaml
     - evals/cases/irregular-outline.yaml
+    - evals/cases/clean-popup.yaml
+    - evals/cases/ornament-scope.yaml
+    - evals/cases/material-finish.yaml
+    - evals/cases/taigu-base.yaml
   defaults:
     timeout_seconds: 90
 
