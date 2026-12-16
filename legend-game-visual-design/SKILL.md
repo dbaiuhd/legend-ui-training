@@ -33,6 +33,7 @@ description: 为中文传奇手游设计、评图、改图和撰写生图提示�
 
 - 活动与礼包：[弹窗美术](references/mobile-popup-art-direction.md)、[异形与题字](references/legend-irregular-gift-popup-lettering-20261209.md)、[开服活动与侧栏](references/legend-launch-activity-shell-20261209.md)、[活动系统与礼包画板](references/approved-activity-systems-20261117.md)。
 - 经典功能窗：[控件与列表](references/functional-ui-design.md)、[经典面板](references/approved-legacy-ui-20261120.md)、[单件](references/huaban-87590395-legend-ui-popup-board.md)、[成套](references/huaban-90162179-legend-ui-popup-board.md)。
+- 《太古九秘》复古功能窗反馈：[专题规则](references/taigu-ji-mi-ui-feedback-20261215.md)。图一《幸运项链》负责材质与功能窗语言，九秘原型只负责功能清单；用户否定的环排、胶囊姓名条、厚石碑和简单换色九宫格不可复用。
 - 提升类按操作结果选[合成、强化、装备升级与角色转生](references/legend-synthesis-forge-20261209.md)，重点看右侧操作区。另见[圆盘与剧情](references/approved-ui-story-20261110.md)、[主题养成与特权](references/approved-themed-ui-20261117.md)。
 - [传奇超变](references/chaobian-themed-panels.md)和[动态活动](references/chaobian-activity-motion.md)按主题选色。仅明确指定或延续[暗黑超变](references/dark-chaobian.md)项目时优先用黑金薄边、少量红纹，禁用黑铁。
 - [独立题字与 Logo](references/logo-design.md)、[宣传图](references/marketing-design.md)、[商店五图](references/legend-app-store-five-20261208.md)、[买量](references/huaban-buy-traffic-board.md)、[横幅与 KV](references/huaban-19157479-banner-board.md)按实际用途选用。游戏内 UI 不引入广告口号或额外按钮。
