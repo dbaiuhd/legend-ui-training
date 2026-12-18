@@ -8,7 +8,7 @@ environment:
 skills:
   - source: local_path
     path: .
-    include: [SKILL.md, "references/**", "assets/clean-popup-20261215/**"]
+    include: [SKILL.md, "references/**", "scripts/review_sheet.py", "assets/clean-popup-20261215/**"]
 
 engine:
   # 使用本机配置的 Codex。
@@ -24,6 +24,9 @@ cases:
     - evals/cases/ornament-scope.yaml
     - evals/cases/material-finish.yaml
     - evals/cases/taigu-base.yaml
+    - evals/cases/sword-contact.yaml
+    - evals/cases/floating-inscription.yaml
+    - evals/cases/reject-both.yaml
   defaults:
     timeout_seconds: 90
 
