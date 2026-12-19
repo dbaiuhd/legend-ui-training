@@ -27,6 +27,9 @@ cases:
     - evals/cases/sword-contact.yaml
     - evals/cases/floating-inscription.yaml
     - evals/cases/reject-both.yaml
+    - evals/cases/crest-choice.yaml
+    - evals/cases/crest-set.yaml
+    - evals/cases/learning-stop.yaml
   defaults:
     timeout_seconds: 90
 

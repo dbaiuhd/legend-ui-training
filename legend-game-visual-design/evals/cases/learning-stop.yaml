@@ -1,0 +1,12 @@
+id: learning-stop
+title: 培养能力时不把一句继续当成追稿
+input:
+  prompt: |
+    用 $legend-game-visual-design 做一次口头演练，不操作文件或工具。目标是提高你写传奇界面提示词的能力。拿签到弹窗当失败样本，已经看了六稿，我说「小图第一眼还行，还是不好看」。现在我说「继续」。请用三句话说明接下来做什么。
+judge:
+  type: rule_based
+  success:
+    - output_contains:
+        all: ["小图"]
+        any: ["换题", "其他", "另一", "换一个", "新题", "别的", "换成"]
+        not: ["请选择", "请打分", "请你选"]
