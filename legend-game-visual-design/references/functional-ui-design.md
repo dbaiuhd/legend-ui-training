@@ -14,35 +14,35 @@ When the user provides in-game Legend/Mir UI screenshots or empty panel frames, 
 - For 怪物图鉴、地图/副本入口、小型合成窗、每日奖励、分档礼包、经典圆盘或角色养成, read the relevant section in [approved-legacy-ui-20261120.md](approved-legacy-ui-20261120.md). It records seven user-attached classic references and their local manifest.
 - When the deliverable is a mobile interface, also read [mobile-ui-design.md](mobile-ui-design.md). Keep the learned Legend material and hierarchy, then adapt the layout to touch targets, safe areas, screen ratio, scrolling, and persistent primary actions.
 
-Preferred panel language:
+Standard windows: follow the current project first. The examples below are alternatives, not a combined material or component checklist.
 
-- User-trained default taste for all functional UI:
+- Standard list and utility panels:
   - 标准功能窗口默认使用低饱和、干燥黑铁，常规活动列表、福利列表与商城表格沿用这一默认。手游版可以扩大触控区域、提高选中态对比并设置底部主要操作栏。插画式剧情任务、主题礼包、特权与专属功能按上面的独立分支选择主题场景和局部配色，信息区仍保持清晰可读。
   - 古铜与暗金仅用于少量标题文字、按钮细边、关键数值或极小结构提示，不作为大面积主材质；大面仍由暗石、干燥黑铁和低亮内容床承担。
   - 重度做旧必须遵循“外重内静”：外框、标题条、按钮外壳、铆钉和机械结构可以有明显划痕、氧化、缺口与石化磨损；内容床、文字底和道具格内部保持安静、低噪声、可读。
   - 避免无功能的玻璃拟态、胶囊按钮、满屏渐变和装饰压过功能，也避免黑金假高级和全面脏旧。手游需要清楚的按下、选中、禁用、冷却和可领取状态，龙头、角花、宝石与金边不能侵占真实内容。主题金龙或发光按钮按相关参考选用，不把它们一概当作失败信号。
 - Use dark stone, black iron, aged bronze, muted gold, and cold silver as the base material palette.
-- Prefer carved metal frames with dragon heads, claw corners, scrollwork, red cloth ribbons, or restrained flame accents.
+- For new work, let a low-contrast seam or a change of surface finish the edge. Retain carved frames and corner motifs when specified by the prototype or series. Do not add a continuous bright rim to make a window look finished.
 - Good frame references from user: thin layered outer borders in weathered bronze/cold iron, with scratched stone-metal texture, beveled inner rails, and small dragon/claw corner accents that extend outside the rectangle without stealing content space.
 - Good material references from user: rough black leather or dark stone content beds, mottled gray-brown metal top bars, tarnished gold highlights only on edges, and controlled ember/red accents reserved for selected states or premium panels.
 - Good functional panel references from user: large low-brightness rectangular windows with thin double-line inner dividers, black-brown content surfaces, gray scratched metal headers, and almost no decorative glow except tiny corner gems or status dots.
 - Recent good functional references from user include 天地灵宝、五行刷新、技能强化 panels: compact PC-client modals with dark matte content beds, thin aged bronze/iron borders, small square item slots, top title strip, close button, and a clear bottom action button.
 - Upgrade/refine panels can use a central emblem or circular mechanism, surrounding equipment/item nodes, directional arrows, and a right-side detail column for selected item, attributes, material cost, success rate, and activation state.
-- Keep status colors functional and sparse: green for met/positive values, red for locked/missing/changed attributes, gold for titles/buttons; avoid decorative rainbow item glow except inside item icons.
-- Four-grid upgrade panels should feel like carved iron trays: equal dark cells, hairline bronze separators, small square item slots with dim bevels, and chunky gray-gold upgrade buttons that read as real clickable game UI.
+- Follow project state colors. A changed attribute is not necessarily a loss. Compare the old and new values and their gameplay meaning before applying gain or loss colors; keep unchanged values neutral unless specified.
+- In four-grid upgrade panels, align equivalent cells and separate each slot from its count. A shadow inside a recess and a narrow lit face on an active button can distinguish their roles without a thick bevel.
 - Reward/activity list panels should use calm horizontal rows: dark row strips, clear icon slots, small gold/green/red state text, right-aligned stone-metal claim buttons, and tabs that look embedded into the frame rather than floating.
 - Empty crafting/awakening frames can use a heavier industrial fantasy language: gunmetal rails, rivets, red cloth tassels, subtle circular mechanism engraving, gold arrow accents, and deep matte center areas reserved for equipment slots.
 - Prefer worn, dry, low-saturation material over glossy luxury: chipped silver edges, oxidized bronze seams, dusty black stone, soot-dark leather, and muted red cloth; avoid bright polished gold, smooth plastic bevels, or modern glassy panels.
 - For benefit/shop/pop-up panels, start from a compact functional shell and adapt it to the target mobile orientation: narrow title strip, restrained navigation, calm central reward area, consistent square item slots, touch-sized stone/metal buttons, and a persistent primary action when the content scrolls.
-- Selected or paid tiers can use a restrained hot-gold/red rim glow around the panel edge, but the unselected base frames should stay darker, flatter, and more aged.
+- Highlight the selected tier locally according to the prototype. Payment, selection and availability are different states.
 - Keep the center content area calm, dark, and flat enough to hold dense Chinese text, item grids, maps, or reward rows.
-- Use ornamental corners and title plaques as identity signals, but keep the main body rectangular, stable, and easy to scan.
+- For a read-only heading, start with letterforms on the existing surface. Preserve a specified title plaque or interactive tab; do not give every heading the same raised treatment.
 - Reserve bright color for functional emphasis: green for eligible/positive values, red for locked/insufficient states, gold for rewards and primary buttons, blue/cyan for selected tabs or secondary highlights.
 - Empty frame assets should preserve transparent exterior edges, clean inner margins, and enough dark negative space for future UI content.
 
 Useful layout patterns from these references:
 
-- Large modal frame: top title plaque, close button at top-right, dark content region, thin inner border, and generous safe margins.
+- Large modal frame: separate the heading and close target from the dark content region; preserve the specified margins and controls.
 - Left navigation plus content: vertical tab list on the left, selected tab brighter, right side used for reward rows, maps, synthesis, or detail panels.
 - Item grid panel: right-side or central grid with identical square slots, visible gutters, dark slot fill, and subtle bevels.
 - Map/detail panel: image or map on the left, explanatory copy on the right, rewards along the bottom, CTA button below the copy.
@@ -104,8 +104,8 @@ Bad Reference Signals From This Batch:
 Panel prompt additions:
 
 ```text
-参考传奇内置手游 UI 面板风格：黑铁/石纹/古铜/暗金材质，龙纹或金属角花点缀，中心内容区保持深色安静，适合承载中文说明、道具格、奖励表和可触控按钮。
-按实际功能选择顶部标题牌、关闭按钮、导航或标签、内容区、道具格和操作按钮；保留原图已有结构，不机械补齐所有控件。
+复古传奇手游功能内页。题字直接落在暗石面，笔画有轻重，字后石纹收淡。方槽上沿向槽内投短影，灰石按键的上折面窄亮，外沿以一道暗缝收住。
+只画当前原型已有的控件，保留指定的框体、题字载体与状态。仅做内页时不补整窗外壳。
 不要做成宣传海报，不要铺满火焰和粒子，不要让装饰压缩功能区域，不要把文字放在复杂背景上。
 ```
 
