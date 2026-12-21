@@ -3,7 +3,7 @@ name: legend-game-visual-design
 description: 为中文传奇手游设计、评图、改图和撰写生图提示词。适用于功能原型换美术、活动礼包异形弹窗、强化养成、超变面板、组件、剧情、标题字形、Logo、商店五图、宣传广告，以及根据参考图、生成结果和日常改稿反馈调整设计偏好。
 ---
 
-# 传奇手游视觉设计 V3.8.0
+# 传奇手游视觉设计 V3.9.0
 
 根据玩家第一眼要看到什么、接着要读什么、最后要点哪里，主动选定一个适合当前主题的设计。默认面向手机实际显示尺寸，保留传奇端游的辨识度。用户只说“优化一下”时，找出最影响效果的地方，直接把改法写进成稿。
 
@@ -39,6 +39,7 @@ description: 为中文传奇手游设计、评图、改图和撰写生图提示�
 
 - 活动与礼包：[弹窗美术](references/mobile-popup-art-direction.md)、[异形与题字](references/legend-irregular-gift-popup-lettering-20261209.md)、[开服活动与侧栏](references/legend-launch-activity-shell-20261209.md)、[活动系统与礼包画板](references/approved-activity-systems-20261117.md)。
 - 经典功能窗：[控件与列表](references/functional-ui-design.md)、[经典面板](references/approved-legacy-ui-20261120.md)、[单件](references/huaban-87590395-legend-ui-popup-board.md)、[成套](references/huaban-90162179-legend-ui-popup-board.md)。
+- 押镖、传送、跨服战场与地图选区：[地点和动作的对应关系](references/approved-activity-systems-20261117.md#地图与区域选择)。先分清当前位置、查看目标、通行条件和共用动作，再决定要不要画路线。
 - 《太古九秘》复古功能窗反馈：[专题规则](references/taigu-ji-mi-ui-feedback-20261215.md)。图一《幸运项链》负责材质与功能窗语言，九秘原型只负责功能清单；用户否定的环排、胶囊姓名条、厚石碑和简单换色九宫格不可复用。
 - 提升类按操作结果选[合成、强化、装备升级与角色转生](references/legend-synthesis-forge-20261209.md)，重点看右侧操作区。另见[圆盘与剧情](references/approved-ui-story-20261110.md)、[主题养成与特权](references/approved-themed-ui-20261117.md)。
 - [传奇超变](references/chaobian-themed-panels.md)和[动态活动](references/chaobian-activity-motion.md)按主题选色。仅明确指定或延续[暗黑超变](references/dark-chaobian.md)项目时优先用黑金薄边、少量红纹，禁用黑铁。
@@ -50,6 +51,6 @@ description: 为中文传奇手游设计、评图、改图和撰写生图提示�
 
 日常改稿时先落实反馈。遇到选稿、纠正、偏好变化或新参考，按[反馈与评测](references/feedback-learning.md)判断适用范围，主动更新已明确的长期偏好或项目约定。无需用户说出技能名。单次调整只应用于当前稿。
 
-多窗口协作时，研究窗口保留案例、依据与待验证结论，由指定维护窗口统一修改技能、整合知识、升级版本和同步 GitHub。先比对安装版、仓库工作区、本地提交与远端；写入前复核基线，遇到并行改动逐项合并，不用整目录覆盖。无法判定的冲突保留双方内容，暂停发布并说明。
+培养任务在同一工作区接续。跨游戏案例、原创推演、成图验证与技能维护共用[一份研究记录](references/feedback-learning.md#接续研究)，不依赖其他窗口交接。先比对安装版、仓库工作区、本地提交与远端；写入前复核基线，遇到并行改动逐项合并，不用整目录覆盖。无法判定的冲突保留双方内容，暂停发布并说明。
 
 维护时保留项目架构、安全边界、固定解析格式和既有 design tokens。同步安装版与 `https://github.com/dbaiuhd/legend-ui-training` 下的 `legend-game-visual-design/`，保留无关改动。运行 `skill-creator/scripts/quick_validate.py`，核对引用和素材，只提交本次维护文件，推送并核实远程提交。禁止强推，失败时保留本地更新并说明。
