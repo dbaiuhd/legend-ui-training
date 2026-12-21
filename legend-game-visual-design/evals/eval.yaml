@@ -8,7 +8,7 @@ environment:
 skills:
   - source: local_path
     path: .
-    include: [SKILL.md, "references/**", "scripts/review_sheet.py", "assets/clean-popup-20261215/**"]
+    include: [SKILL.md, "references/**", "scripts/review_sheet.py", "scripts/check_regions.py", "assets/clean-popup-20261215/**"]
 
 engine:
   # 使用本机配置的 Codex。
