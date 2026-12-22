@@ -20,7 +20,7 @@ class RegionTests(unittest.TestCase):
         self.blank = Image.new("RGBA", (6, 5))
         self.blank.save(self.folder / "before.png")
 
-    def check(self, image, *args, error=None):
+    def check(self, image, *args, error=None, full=False):
         if isinstance(image, Image.Image):
             image.save(self.folder / "after.png")
             image = "after.png"
@@ -33,7 +33,41 @@ class RegionTests(unittest.TestCase):
             self.assertIn(error, result.stderr)
             return
         self.assertEqual(result.returncode, 0, result.stderr)
-        return json.loads(result.stdout)["regions"]
+        report = json.loads(result.stdout)
+        return report if full else report["regions"]
+
+    def test_matte_preserves_raw_and_separates_hidden_rgb_from_filled_hole(self):
+        edit = self.blank.copy()
+        edit.putpixel((0, 0), (245, 102, 1, 0))
+        edit.putpixel((1, 0), (0, 0, 0, 255))
+        rect = ("--rect", 0, 0, 2, 1)
+        raw = self.check(edit, *rect, full=True)
+        self.assertNotIn("on_matte", raw)
+        result = self.check(edit, *rect, "--matte", 0, 0, 0,
+                            "--matte", 255, 255, 255, full=True)
+        black, white = result.pop("on_matte")
+        self.assertEqual(result, raw)
+        self.assertEqual(raw["regions"][0]["inside"]["changed"], 2)
+        self.assertEqual(black["rgb"], [0, 0, 0])
+        self.assertEqual(white["rgb"], [255, 255, 255])
+        self.assertEqual(black["regions"][0]["inside"]["changed"], 0)
+        self.assertEqual(white["regions"][0]["inside"]["over"], 1)
+
+    def test_partial_alpha_on_colored_matte_and_margin(self):
+        edit = self.blank.copy()
+        edit.putpixel((0, 0), (20, 100, 150, 128))
+        edit.putpixel((1, 0), (42, 100, 150, 128))
+        args = ("--rect", 0, 0, 1, 1, "--pad", 1, "--matte", 20, 100, 150)
+        row = self.check(edit, *args, full=True)["on_matte"][0]["regions"][0]
+        self.assertEqual(row["inside"]["changed"], 0)
+        self.assertEqual(row["outside_band"]["over"], 1)
+        row = self.check(edit, *args, "--threshold", 11, full=True)["on_matte"][0]["regions"][0]
+        self.assertEqual(row["outside_band"]["over"], 0)
+
+    def test_reject_invalid_matte(self):
+        for value in (-1, 256):
+            self.check(self.blank, "--rect", 0, 0, 1, 1, "--matte", 0, value, 0,
+                       error="Matte channels")
 
     def test_alpha_hidden_rgb_threshold_and_corner(self):
         edit = self.blank.copy()

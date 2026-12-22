@@ -39,6 +39,10 @@ def compare(before, after, rects, pad=8, threshold=10):
     return {"size": [w, h], "pad": pad, "threshold": threshold, "regions": rows}
 
 
+def composite(image, rgb):
+    return Image.alpha_composite(Image.new("RGBA", image.size, (*rgb, 255)), image)
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("before")
@@ -47,10 +51,21 @@ def main():
                         metavar=("X", "Y", "WIDTH", "HEIGHT"))
     parser.add_argument("--pad", type=int, default=8)
     parser.add_argument("--threshold", type=int, default=10)
+    parser.add_argument("--matte", nargs=3, type=int, action="append", default=[],
+                        metavar=("R", "G", "B"),
+                        help="Also compare both stills on this opaque RGB background; repeatable.")
     args = parser.parse_args()
     try:
-        result = compare(load_still(args.before), load_still(args.after),
-                         args.rect, args.pad, args.threshold)
+        if any(not 0 <= channel <= 255 for rgb in args.matte for channel in rgb):
+            raise ValueError("Matte channels must be from 0 to 255.")
+        before, after = load_still(args.before), load_still(args.after)
+        result = compare(before, after, args.rect, args.pad, args.threshold)
+        if args.matte:
+            result["on_matte"] = []
+            for rgb in args.matte:
+                view = compare(composite(before, rgb), composite(after, rgb),
+                               args.rect, args.pad, args.threshold)
+                result["on_matte"].append({"rgb": rgb, "regions": view["regions"]})
     except (OSError, ValueError) as error:
         parser.error(str(error))
     print(json.dumps(result))
